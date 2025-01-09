@@ -1,4 +1,4 @@
-# Welcome to the Haskell Plutus for universities/Colleges students
+# Welcome to the Haskell Plutus for universities/Colleges.
 
 ## Introduction
 
