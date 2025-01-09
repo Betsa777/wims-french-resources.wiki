@@ -31,7 +31,7 @@ In order to avoid frustrations, students getting lost, misinformation or confusi
 
 #### Haskell Self Paced Interactive Activities
 
-1. [Complete these Haskell activities : 1 - 19](https://github.com/input-output-hk/haskell-course) 
+1. [Complete these IOG Haskell activities : 1 - 19](https://github.com/input-output-hk/haskell-course) 
 
 
 
