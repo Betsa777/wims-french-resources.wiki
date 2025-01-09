@@ -1,4 +1,4 @@
-[](https://coxygen.co/live/wp-content/uploads/2024/03/image187-removebg-preview.png)
+![coxygen global](https://github.com/user-attachments/assets/d896e198-22f1-4c34-bafd-bd7f39f61f58)
 
 # Welcome to the Haskell Plutus for universities/Colleges.
 
