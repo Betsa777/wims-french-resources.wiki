@@ -29,6 +29,7 @@ In order to avoid frustrations, students getting lost, misinformation or confusi
 1. Very strong research skills and high commitment to withstand challenges, applying yourselves to new technologies without giving up
 1. Access to reliable internet and having relevant effective hardware resources and committed to put at least 30 hours on self paced activities
 1. University/College details for your Profile : Complete This Google [Enrollment Form](https://forms.gle/SRfNLuJJ3nFCA9iq9). Information will be kept private and secret and will be used for this training and onchain credential CNFT.
+1. Knowledge and usage of Cardano wallets(preprod/preview/mainnet), secret keys management, test ADA, suggested wallets nami, lace, eternl, and others https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets, https://docs.cardano.org/cardano-testnets/tools/faucet
 
 #### Haskell Self Paced Interactive Activities
 
