@@ -1,0 +1,40 @@
+# Welcome to the Haskell Plutus for universities/Colleges students
+
+## Introduction
+
+### Aim
+
+The vision of this project is to grow Cardano developer ecosystem and also to upskill universities/colleges students in Web 3 Cardano Smart Contract development.
+
+#### Ojectives
+
+* students create blockchain asserts e.g. Fungle Tokens, Non Fungible Tokens
+* students create onchain Smart Contracts with Haskell Plutus
+* students gain basic knowledge of Cardano  ecosystem technologies: CIP1694, Midnight and Hydra
+* upskill students on problem solving skills and functional programming 
+
+#### Live Support and Contact Details:
+
+1. Join telegram for 24/7 live support https://t.me/coxygenglobal
+1. Join discord at https://discord.gg/RxrhMgnSb4
+
+#### Pre-requisites
+
+In order to avoid frustrations, students getting lost, misinformation or confusions, these are the prerequisites:
+
+1. The target audience for this project are universities/colleges students First Year to Last Year, Post Graduates and researchers
+1. Students must have or must be doing these : Mathematics, Logic, Computer Science, Finance, Web Development, Software Engineering, and the like or must be having these as part of their modules in their disciplines.
+1. Very strong research skills and high commitment to withstand challenges, applying yourselves to new technologies without giving up
+1. Access to reliable internet and having relevant effective hardware resources and committed to put at least 30 hours on self paced activities
+
+#### Haskell Self Paced Interactive Activities
+
+1. [Completed these Haskell activities and repeat them if not well mastered: 1 - 19](https://github.com/input-output-hk/haskell-course) 
+
+
+
+
+
+
+
+
