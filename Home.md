@@ -1,3 +1,5 @@
+[](https://coxygen.co/live/wp-content/uploads/2024/03/image187-removebg-preview.png)
+
 # Welcome to the Haskell Plutus for universities/Colleges.
 
 ## Introduction
