@@ -41,7 +41,6 @@ In order to avoid frustrations, students getting lost, misinformation or confusi
 1. [Plutus Core Specification](https://aiken-lang.org/resources/plutus-core-specification.pdf)
 1. [COQ Smart Contract Formal Verification Framework - M1](https://www.youtube.com/watch?v=srEPiyU8jQI)
 1. [UntypedPlutusCore Evaluation Machine Cek](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-core/UntypedPlutusCore-Evaluation-Machine-Cek.html)
-1. Plutus Documentatios Intersect MBO
 1. [Plutus Ledger APIs : V1, V2, V3](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-ledger-api/)
 1. [PlutusTx Prelude](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-tx/PlutusTx-Prelude.html)
 1. [Smart Contract Guided Tutorials Weeks(1-8,10)](https://plutus-pioneer-program.readthedocs.io/en/latest/index.html)
