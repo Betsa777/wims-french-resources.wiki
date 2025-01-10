@@ -12,11 +12,12 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 
 ## C: Ojectives
 
-* students create blockchain asserts e.g. Fungle Tokens, Non Fungible Tokens
+* students create blockchain asserts e.g. Fungible Tokens, Non Fungible Tokens
 * students create onchain Smart Contracts with Haskell Plutus
 * students gain basic knowledge of Cardano  ecosystem technologies: CIP1694, Midnight and Midgard(Hydra)
 * upskill students on problem solving skills and functional programming 
 * provide live support and collaboration with Intersect MBO Developer Advoate Program
+* students contribute to Cardano Open Source Intersect github activities(fork, pull requests, commits, developer experince, etc)
 
 ## D: Live Support and Contact Details:
 
