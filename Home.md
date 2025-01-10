@@ -1,6 +1,8 @@
 ![coxygen global](https://github.com/user-attachments/assets/d896e198-22f1-4c34-bafd-bd7f39f61f58)
 
-# Welcome to the Haskell Plutus for universities/Colleges.
+You are all welcome to the Haskell Plutus for Universities/Colleges. 
+
+[Code It Right With Plutus Code](https://www.youtube.com/watch?v=lQ8Yj5tcPVo)
 
 ## A: Introduction
 
