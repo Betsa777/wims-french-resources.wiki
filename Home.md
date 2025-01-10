@@ -14,6 +14,7 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 * students create onchain Smart Contracts with Haskell Plutus
 * students gain basic knowledge of Cardano  ecosystem technologies: CIP1694, Midnight and Hydra
 * upskill students on problem solving skills and functional programming 
+* provide live support and collaboration with Intersect MBO Developer Advoate Program
 
 #### Live Support and Contact Details:
 
@@ -35,6 +36,7 @@ In order to avoid frustrations, students getting lost, misinformation or confusi
 #### Haskell Self Paced Interactive Activities
 
 1. [Complete these IOG Haskell activities : 1 - 19](https://github.com/input-output-hk/haskell-course) 
+1. [IntersectMBO Plutus User Guide](https://plutus.cardano.intersectmbo.org/docs/)
 
 
 
