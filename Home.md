@@ -27,7 +27,7 @@ In order to avoid frustrations, students getting lost, misinformation or confusi
 1. The target audience for this project are universities/colleges students First Year to Last Year, Post Graduates and researchers
 1. Students must have or must be doing these : Mathematics, Logic, Computer Science, Finance, Web Development, Software Engineering, and the like or must be having these as part of their modules in their disciplines.
 1. Very strong research skills and high commitment to withstand challenges, applying yourselves to new technologies without giving up
-1. Access to reliable internet and having relevant effective hardware resources and committed to put at least 30 hours on self paced activities
+1. Access to reliable internet and having relevant effective hardware resources and committed to put at many hours on self paced activities
 1. University/College details for your Profile : Complete This Google [Enrollment Form](https://forms.gle/SRfNLuJJ3nFCA9iq9). Information will be kept private and secret and will be used for this training and onchain credential CNFT.
 1. Knowledge and usage of Cardano wallets(preprod/preview/mainnet), secret keys management, test ADA, suggested wallets nami, lace, eternl, and others https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets, https://docs.cardano.org/cardano-testnets/tools/faucet
 1. Extreme Abstract Problem Solving(EABS) : this requires you to have mental stamina, a sort of being a mental juggler of infinite abstract objects: not only will Haskell through you to this Hell but eUTXO, Plutus, Cardano and not the list problems to solve coming your way. Quite often, in videos/presentations you will hear them say:`it's easy`. Take it to mean the opposite!
