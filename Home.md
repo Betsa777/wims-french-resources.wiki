@@ -2,7 +2,7 @@
 
 You are all welcome to the Haskell Plutus for Universities/Colleges. 
 
-[Code It Right With Plutus Code](https://www.youtube.com/watch?v=lQ8Yj5tcPVo)
+[Code It Right With Plutus Code : Music & Dance Challenge for Universities/Collegues Students](https://www.youtube.com/watch?v=lQ8Yj5tcPVo)
 
 ## A: Introduction
 
