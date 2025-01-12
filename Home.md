@@ -49,8 +49,7 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 
 ## F: Haskell Self Paced Interactive Activities
 
-1. [Complete these IOG Haskell activities : 1 - 19](https://github.com/input-output-hk/haskell-course) 
-> If the above course is not opening, then use this [WIMS Repository](https://github.com/wimsio/haskell-course)
+1. [Complete these IOG Haskell activities : 1 - 19](https://github.com/input-output-hk/haskell-course) If the above course is not opening, then use this [WIMS Repository](https://github.com/wimsio/haskell-course)
 1. [Cardano Architecture](https://www.youtube.com/watch?v=PKzkzqUB8e0)
 1. [IntersectMBO Plutus User Guide](https://plutus.cardano.intersectmbo.org/docs/)
 1. [Plutus Core Specification](https://aiken-lang.org/resources/plutus-core-specification.pdf)
