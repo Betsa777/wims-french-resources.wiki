@@ -56,16 +56,18 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 1. [Plutus Core Specification](https://aiken-lang.org/resources/plutus-core-specification.pdf)
 1. [COQ Smart Contract Formal Verification Framework - M1](https://www.youtube.com/watch?v=srEPiyU8jQI)
 1. [UntypedPlutusCore Evaluation Machine Cek](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-core/UntypedPlutusCore-Evaluation-Machine-Cek.html)
-1. [Plutus Ledger APIs : V1, V2, V3](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-ledger-api/)
-1. [PlutusTx Prelude](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-tx/PlutusTx-Prelude.html)
+1. [Plutus Ledger APIs : V1, V2, V3](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-ledger-api/),[PlutusTx Prelude](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-tx/PlutusTx-Prelude.html)
 1. [Smart Contract Guided Tutorials Weeks(1-8,10)](https://plutus-pioneer-program.readthedocs.io/en/latest/index.html)
-1. [Practicals Smart Contract Demos Onchain & Offchain](https://kuberide.com/ide/kuber)
+1. [Practicals Smart Contract Demos Onchain & Offchain](https://kuberide.com/ide/kuber), Each University/College produce 2 working RWAs using Haskell Plutus.
+1. Cardano Trending Technologies: Each university/College show case CIP-1694, Midnight and Hydra(Midgard) technologies
 
 
 ------------------------------------------------------------------------------------------------------
 
 
 By Bernard Sibanda 10-01-2025 - cto@wims.io, cto@coxygen.co, +27 73 182 0631 dicord : @wims5274, X: @wimscardano, telegram : @coxygenglobal
+
+***NOTE*** : Content above may be changed at anytime without notice. It is you duty to keep updating because IT changes frequently.
 
 
 
