@@ -46,6 +46,7 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 - at least **20 students complete the journey**
 - each university to produce and show case at least **(2) Real World Applications(RWA) using Haskell Plutus**. Each RWA application must have **Onchain & Offchain** integrated working code on **preproduction testnet**
 - each RWA have **property based testing** Haskell Plutus code and implement **Formal source code Proofs**
+- **licensing must be open source** : MIT, Creative Commons, etc
 
 ## F: Haskell Self Paced Interactive Activities
 
