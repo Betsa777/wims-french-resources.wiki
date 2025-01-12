@@ -26,15 +26,26 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 
 ## E: Pre-requisites
 
-In order to avoid frustrations, students getting lost, misinformation or confusions, these are the prerequisites:
+**In order to avoid frustrations**, students getting lost, misinformation or confusions, these are the prerequisites:
 
-1. The target audience for this project are universities/colleges students First Year to Last Year, Post Graduates and researchers
-1. Students must have or must be doing these : Mathematics, Logic, Computer Science, Finance, Web Development, Software Engineering, and the like or must be having these as part of their modules in their disciplines.
-1. Very strong research skills and high commitment to withstand challenges, applying yourselves to new technologies without giving up
-1. Access to reliable internet and having relevant effective hardware resources and committed to put at many hours on self paced activities
-1. University/College details for your Profile : Complete This Google [Enrollment Form](https://forms.gle/SRfNLuJJ3nFCA9iq9). Information will be kept private and secret and will be used for this training and onchain credential CNFT.
-1. Knowledge and usage of Cardano wallets(preprod/preview/mainnet), secret keys management, test ADA, suggested wallets nami, lace, eternl, and others https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets, https://docs.cardano.org/cardano-testnets/tools/faucet
-1. Extreme Abstract Problem Solving(EABS) : this requires you to have mental stamina, a sort of being a mental juggler of infinite abstract objects: not only will Haskell through you to this Hell but eUTXO, Plutus, Cardano and not the list problems to solve coming your way. Quite often, in videos/presentations you will hear them say:`it's easy`. Take it to mean the opposite!
+1. The target audience for this project is **university/college students** from First Year to Final Year, Postgraduates, and researchers.  
+2. Students must have or be studying the following: **Mathematics, Logic, Computer Science, Finance, Web Development, proficiency in manipulating Data Structures & Algorithms, Full-stack Development, Software Engineering, and similar fields** or must have these as part of their modules in their disciplines.  
+3. **Very strong research skills** and high commitment to overcome challenges, applying themselves to new technologies without giving up.  
+4. Access to **reliable internet, relevant and effective hardware resources, and a commitment to dedicate many hours to self-paced activities.**  
+5. University/College details for your profile: Complete this Google [**[Enrollment Form](https://forms.gle/SRfNLuJJ3nFCA9iq9)**](https://forms.gle/SRfNLuJJ3nFCA9iq9). Information will be kept private and confidential and will be used only for this training and on-chain credential CNFT.  
+6. Knowledge and usage of **Cardano wallets** (Preprod/Preview/Mainnet), secret key management, test ADA; suggested wallets include Nami, Lace, Eternl, and others. For more information, visit:  
+   - [[Types of Wallets](https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets)](https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets)  
+   - [[Faucet Tools](https://docs.cardano.org/cardano-testnets/tools/faucet)](https://docs.cardano.org/cardano-testnets/tools/faucet)  
+7. **Extreme Abstract Problem Solving (EABS):** This requires mental stamina, akin to being a mental juggler of infinite abstract objects. Haskell will challenge you in this domain, along with eUTXO, Plutus, Cardano, and other problems that will come your way. Quite often, in videos or presentations, you will hear them say: "it's easy." Take it to mean the opposite!  
+8. **Developer Environment Management:** Install Linux (CLI commands, shell scripting), GHC (Haskell Compiler), Haskell package managers/tools (Nix, Cabal, Stack, etc.), version control (GitHub/Git), Docker, Windows Subsystem for Linux, VS Code editor, online Haskell compilers, and GitHub collaboration (Peer Reviews, Pull Requests, Merging, Commits, Forks, Git commands, Pipelining, Deployment, etc.).  
+   - **Rationale:** Students must be able to work on any open-source Cardano project without constraints or issues. (Cardano Intersect has open-source jobs, both unpaid and paid, as do many other Cardano communities). **Developer tooling and environment setup will not be taught**: All participants must already be proficient in these before joining.
+
+**NOTE**: If you do not meet the above but you are **passionate about learning Cardano Skills**, then be **committed and join** because this will boost your developer skills and make you one of the world's top 5%.
+
+## Output expectation for each qualifying university/college: 
+- at least **20 students complete the journey**
+- each university to produce and show case at least **(2) Real World Applications(RWA) using Haskell Plutus**. Each RWA application must have **Onchain & Offchain** integrated working code on **preproduction testnet**
+- each RWA have **property based testing** Haskell Plutus code and implement **Formal source code Proofs**
 
 ## F: Haskell Self Paced Interactive Activities
 
