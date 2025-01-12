@@ -46,7 +46,7 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 - at least **20 students complete the journey**
 - each university to produce and show case at least **(2) Real World Applications(RWA) using Haskell Plutus**. Each RWA application must have **Onchain & Offchain** integrated working code on **preproduction testnet**
 - each RWA have **property based testing** Haskell Plutus code and implement **Formal source code Proofs**
-- **licensing must be OPEN SOURCE** : MIT, Creative Commons, etc
+- **licensing must be OPEN SOURCE** : MIT 
 
 ## F: Haskell Self Paced Interactive Activities
 
@@ -59,7 +59,7 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 1. [Plutus Ledger APIs : V1, V2, V3](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-ledger-api/),[PlutusTx Prelude](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-tx/PlutusTx-Prelude.html)
 1. [Smart Contract Guided Tutorials Weeks(1-8,10)](https://plutus-pioneer-program.readthedocs.io/en/latest/index.html)
 1. [Practicals Smart Contract Demos Onchain & Offchain](https://kuberide.com/ide/kuber), Each University/College produce 2 working RWAs using Haskell Plutus.
-1. Cardano Trending Technologies: Each university/College show case CIP-1694, Midnight and Hydra(Midgard) technologies
+1. Cardano Trending Technologies: Each university/College show case **CIP-1694, Midnight and Hydra(Midgard)** technologies
 
 
 ------------------------------------------------------------------------------------------------------
