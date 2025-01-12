@@ -67,8 +67,7 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 
 By Bernard Sibanda 10-01-2025 - cto@wims.io, cto@coxygen.co, +27 73 182 0631 dicord : @wims5274, X: @wimscardano, telegram : @coxygenglobal
 
-***NOTE*** : Content above may be changed at anytime without notice. It is you duty to keep updating because IT changes frequently.
-
+***NOTE*** : Content above may be changed at anytime without notice. Please keep checking here for updates.
 
 
 
