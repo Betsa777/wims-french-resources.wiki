@@ -71,7 +71,6 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 - [Emurgo](https://www.emurgo.io/)
 - [Catalyst Grant Application](https://projectcatalyst.io/funds)
 
-...
 
 ------------------------------------------------------------------------------------------------------
 
