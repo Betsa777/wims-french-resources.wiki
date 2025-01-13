@@ -62,7 +62,7 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 1. [Practicals Smart Contract Demos Onchain & Offchain](https://kuberide.com/ide/kuber), Each University/College produce **2 working RWAs** using Haskell Plutus.
 1. Cardano Trending Technologies: Each university/College show case **[CIP-1694](https://www.emurgo.io/press-news/the-basics-of-cip-1694/), [Midnight](https://docs.midnight.network/develop/) and [Hydra](https://github.com/cardano-scaling/hydra/tree/master) or [Midgard](https://midgardprotocol.com/)** technologies
 
-## G Optional Cardano Upgrades:
+## G: Optional Cardano Upgrades:
 
 - [Cardano Blockchain Certified Associate (CBCA)](https://www.pearsonvue.com/us/en/cardanofoundation.html)
 - [IOG Academy](https://iohk.io/en/blog/posts/2023/02/09/iog-academy-the-pathway-to-becoming-a-cardano-smart-contract-developer/)
