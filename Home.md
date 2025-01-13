@@ -18,6 +18,7 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 * upskill students on problem solving skills and functional programming 
 * provide live support and collaboration with Intersect MBO Developer Advoate Program
 * students contribute to Cardano Open Source Intersect github activities(fork, pull requests, commits, developer experince, etc)
+* promote Cardano communities products, services because they funded this by voting for it. Essential communities list is endless but just to mention a few :- Cardano Foundation, IOG, Intersect, Stakepool Operators, Cardano Developers,Emurgo, Gimbalabs, Cardano Communities globally, etc.
 
 ## D: Live Support and Contact Details:
 
@@ -61,6 +62,15 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 1. [Practicals Smart Contract Demos Onchain & Offchain](https://kuberide.com/ide/kuber), Each University/College produce **2 working RWAs** using Haskell Plutus.
 1. Cardano Trending Technologies: Each university/College show case **[CIP-1694](https://www.emurgo.io/press-news/the-basics-of-cip-1694/), [Midnight](https://docs.midnight.network/develop/) and [Hydra](https://github.com/cardano-scaling/hydra/tree/master) or [Midgard](https://midgardprotocol.com/)** technologies
 
+## G Optional Cardano Upgrades:
+
+- [Cardano Blockchain Certified Associate (CBCA)](https://www.pearsonvue.com/us/en/cardanofoundation.html)
+- [IOG Academy](https://iohk.io/en/blog/posts/2023/02/09/iog-academy-the-pathway-to-becoming-a-cardano-smart-contract-developer/)
+- [Intersect MBO](https://www.intersectmbo.org/)
+- [Dquandrant](https://dquadrant.com/)
+- [Emurgo](https://www.emurgo.io/)
+- [Catalyst Grant Application](https://projectcatalyst.io/funds)
+...
 
 ------------------------------------------------------------------------------------------------------
 
