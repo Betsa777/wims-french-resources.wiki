@@ -59,7 +59,7 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 1. [UntypedPlutusCore Evaluation Machine Cek](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-core/UntypedPlutusCore-Evaluation-Machine-Cek.html)
 1. [Plutus Ledger APIs : V1, V2, V3](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-ledger-api/),[PlutusTx Prelude](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-tx/PlutusTx-Prelude.html)
 1. [Smart Contract Guided Tutorials Weeks(1-8,10)](https://plutus-pioneer-program.readthedocs.io/en/latest/index.html) Skip sections on : a) Use of Playground for testing, b) Plutus Application Backend(PAB)
-1. [Videos Plutus Pioneer Program Iteration 4 IOG Academy](https://github.com/input-output-hk/plutus-pioneer-program)
+1. [Videos Plutus Pioneer Program Iteration 4 IOG Academy - Lecture 1 - 10](https://github.com/input-output-hk/plutus-pioneer-program)
 1. [Practicals Smart Contract Demos Onchain & Offchain](https://kuberide.com/ide/kuber), Each University/College produce **2 working RWAs** using Haskell Plutus.
 1. Cardano Trending Technologies: Each university/College show case **[CIP-1694](https://www.emurgo.io/press-news/the-basics-of-cip-1694/), [Midnight](https://docs.midnight.network/develop/) and [Hydra](https://github.com/cardano-scaling/hydra/tree/master) or [Midgard](https://midgardprotocol.com/)** technologies
 
