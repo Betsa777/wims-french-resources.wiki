@@ -6,6 +6,8 @@ Once more,you are all welcome to the Haskell Plutus for Universities/Colleges.
 
 ## A: Introduction
 
+We are currently running a project approved under Project Catalyst to onboard 16 universities globally. This represents a unique opportunity for your College to be a pioneer and take part in this impactful program.
+
 ## B: Aim
 
 The vision of this project is to grow Cardano developer ecosystem and also to upskill universities/colleges students in Web 3 Cardano Smart Contract development.
