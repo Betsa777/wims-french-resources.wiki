@@ -6,7 +6,9 @@ Once more,you are all welcome to the Haskell Plutus for Universities/Colleges.
 
 ## A: Introduction
 
-We are currently running a project approved under Project Catalyst to onboard 16 universities globally. This represents a unique opportunity for your College to be a pioneer and take part in this impactful program.
+We are currently **running a project approved under Project Catalyst to onboard 16 universities globally**. This represents a unique opportunity for your College to be a pioneer and take part in this impactful program. 
+
+Cardano is home to Project Catalyst, the **world's largest decentralized innovation engine**, designed to solve real-world challenges through community-driven projects.
 
 ## B: Aim
 
