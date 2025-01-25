@@ -37,7 +37,7 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 2. Students must have or be studying the following: **Mathematics, Logic, Computer Science, Finance, Web Development, proficiency in manipulating Data Structures & Algorithms, Full-stack Development, Software Engineering, and similar fields** or must have these as part of their modules in their disciplines.  
 3. **Very strong research skills** and high commitment to overcome challenges, applying themselves to new technologies without giving up.  
 4. Access to **reliable internet, relevant and effective hardware resources, and a commitment to dedicate many hours to self-paced activities.**  
-5. University/College details for your profile: Complete this Google [**[Enrollment Form](https://forms.gle/SRfNLuJJ3nFCA9iq9)**](https://forms.gle/SRfNLuJJ3nFCA9iq9). Information will be kept private and confidential and will be used only for this training and on-chain credential CNFT.  
+5. University/College details for your profile: Complete this Google [**[Enrollment Form](https://coxygen.co/universities/enrollment.php)**](https://forms.gle/SRfNLuJJ3nFCA9iq9). Information will be kept private and confidential and will be used only for this training and on-chain credential CNFT.  
 6. Knowledge and usage of **Cardano wallets** (Preprod/Preview/Mainnet), secret key management, test ADA; suggested wallets include Nami, Lace, Eternl, and others. For more information, visit:  
    - [[Types of Wallets](https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets)](https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets)  
    - [[Faucet Tools](https://docs.cardano.org/cardano-testnets/tools/faucet)](https://docs.cardano.org/cardano-testnets/tools/faucet)  
