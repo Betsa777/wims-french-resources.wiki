@@ -27,6 +27,14 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 ## D: Live Support and Contact Details:
 
 1. Join telegram for 24/7 live support https://t.me/coxygenglobal
+
+![image](https://github.com/user-attachments/assets/e959b034-2a2c-4852-86a1-ba564137af93)
+
+We have established three UTC zones for Haskell Plutus daily sessions: A: -8 to -3 UTC, B: 0 to +5 UTC and C: +6 to +11 UTC
+
+Live session are on freeconference call and link and code is : 
+https://www.freeconferencecall.com/wall/coxygen/  and the login code is 676767
+
 1. Join discord at https://discord.gg/RxrhMgnSb4
 
 ## E: Pre-requisites
