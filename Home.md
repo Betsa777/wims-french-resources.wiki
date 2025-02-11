@@ -28,7 +28,7 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 
 1. Join telegram for 24/7 live support https://t.me/coxygenglobal
 
-![image](https://github.com/user-attachments/assets/e959b034-2a2c-4852-86a1-ba564137af93)
+![image](https://github.com/user-attachments/assets/4482d649-ddb9-40d9-9446-154b33dfec2c)
 
 We have established three UTC zones for Haskell Plutus daily sessions: A: -8 to -3 UTC, B: 0 to +5 UTC and C: +6 to +11 UTC
 
