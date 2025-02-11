@@ -37,6 +37,12 @@ https://www.freeconferencecall.com/wall/coxygen/  and the login code is 676767
 
 1. Join discord at https://discord.gg/RxrhMgnSb4
 
+2. Motivational Incentives based on Open Source Haskell Plutus source code and/or related activites(marketing, coordination, group leaders etc):
+
+![image](https://github.com/user-attachments/assets/fb13c479-8ff5-4b49-8c5e-9f2b0f9bdb3e)
+ 
+The above figures might be revised anytime, keep checking here.
+
 ## E: Pre-requisites
 
 **In order to avoid frustrations**, students getting lost, misinformation or confusions, these are the prerequisites:
