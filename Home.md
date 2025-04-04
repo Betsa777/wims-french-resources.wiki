@@ -72,7 +72,7 @@ The above figures might be revised anytime, keep checking here.
 1. [Complete these IOG Haskell activities : 1 - 19](https://github.com/input-output-hk/haskell-course) 
 a) [English Version](https://github.com/besiwims/haskell-course) 
 b) [French Version](https://github.com/besiwims/haskell-course/tree/main/lessons-french) 
-1. [Cardano Architecture](https://www.youtube.com/watch?v=PKzkzqUB8e0)
+1. [Cardano Architecture](https://www.youtube.com/watch?v=PKzkzqUB8e0) | [Cardano Blockchain Certified Associate (CBCA) from Cardano Foundation](https://academy.cardanofoundation.org/cbca)
 1. [IntersectMBO Plutus User Guide](https://plutus.cardano.intersectmbo.org/docs/)
 1. [Plutus Core Specification](https://aiken-lang.org/resources/plutus-core-specification.pdf)
 1. [COQ Smart Contract Formal Verification Framework - M1](https://www.youtube.com/watch?v=srEPiyU8jQI)
