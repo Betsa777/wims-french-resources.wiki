@@ -1,4 +1,4 @@
-![coxygen global](https://github.com/user-attachments/assets/d896e198-22f1-4c34-bafd-bd7f39f61f58)
+![image](https://github.com/user-attachments/assets/0c55384d-ef99-4b9a-8c04-31e64a87f7ae)
 
 Once more,you are all welcome to the Haskell Plutus for Universities/Colleges. 
 
