@@ -1,3 +1,8 @@
+
+![image](https://github.com/user-attachments/assets/89baab6f-2167-45ce-8179-765e77b896f5)
+
+The above picture is for the First Plutus Pioneer Program under Dr Lars. All the developers there were hard workers. Let us put more effort and be future Cardano Key Engineers!
+
 # 1. Language : English
 
 ![image](https://github.com/user-attachments/assets/0c55384d-ef99-4b9a-8c04-31e64a87f7ae)
