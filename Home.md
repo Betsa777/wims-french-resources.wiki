@@ -189,6 +189,11 @@ Les informations resteront privées et utilisées uniquement pour cette formatio
 1. [Complete these IOG Haskell activities : 1 - 19](https://github.com/input-output-hk/haskell-course)
 a) [English Version](https://github.com/besiwims/haskell-course)
 b) [French Version](https://github.com/besiwims/haskell-course/tree/main/lessons-french)
+
+1. (II) Or Complete Dostrelith(dostrelith678) Short Simplified Haskell Tutorials
+c) [English](https://haskell.hpmeducation.com/), [Videos](https://www.youtube.com/watch?v=Sd3plC985Pw&list=PLAoT_AQC5nO_2bMR85RJksJgcKlvIRKRQ&index=1)
+d) [French](#)
+
 1. [Cardano Architecture](https://www.youtube.com/watch?v=PKzkzqUB8e0) | [Cardano Blockchain Certified Associate (CBCA) from Cardano Foundation](https://academy.cardanofoundation.org/cbca)  
 1. [IntersectMBO Plutus User Guide](https://plutus.cardano.intersectmbo.org/docs/)
 1. [Plutus Core Specification](https://aiken-lang.org/resources/plutus-core-specification.pdf)
