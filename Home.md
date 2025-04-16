@@ -80,7 +80,7 @@ The above figures might be revised anytime, keep checking here.
 a) [English Version](https://github.com/besiwims/haskell-course) 
 b) [French Version](https://github.com/besiwims/haskell-course/tree/main/lessons-french) 
 
-1. (II) Or Complete Dostrelith(dostrelith678) Short Simplified Haskell Tutorials
+1. (II) Or Complete Dostrelith([EDEN] Garden Pool) Short Simplified Haskell Tutorials
 c) [English](https://haskell.hpmeducation.com/), [Videos](https://www.youtube.com/watch?v=Sd3plC985Pw&list=PLAoT_AQC5nO_2bMR85RJksJgcKlvIRKRQ&index=1)
 d) [French](#)
 
