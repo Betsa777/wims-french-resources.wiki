@@ -76,12 +76,11 @@ The above figures might be revised anytime, keep checking here.
 
 ## F: Haskell Self Paced Interactive Activities
 
-1. [Complete these IOG Haskell activities : 1 - 19](https://github.com/input-output-hk/haskell-course) 
-
+1. (I). [Complete these IOG Haskell activities : 1 - 19](https://github.com/input-output-hk/haskell-course) 
 a) [English Version](https://github.com/besiwims/haskell-course) 
 b) [French Version](https://github.com/besiwims/haskell-course/tree/main/lessons-french) 
 
-## Or Complete Dostrelith(dostrelith678) Short Simplified Haskell Tutorials
+1. (II) Or Complete Dostrelith(dostrelith678) Short Simplified Haskell Tutorials
 c) [English](https://haskell.hpmeducation.com/), [Videos](https://www.youtube.com/watch?v=Sd3plC985Pw&list=PLAoT_AQC5nO_2bMR85RJksJgcKlvIRKRQ&index=1)
 d) [French](#)
 
