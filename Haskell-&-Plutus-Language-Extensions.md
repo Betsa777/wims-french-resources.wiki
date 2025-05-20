@@ -26,7 +26,7 @@
 - [23. DeriveAnyClass](#23-deriveanyclass)
 - [24. DeriveGeneric](#24-derivegeneric)
 - [25. TypeApplications](#25-typeapplications)
-- [26. Summary Table Cheat Sheat](#26-table)
+- [26. Summary Table Cheat Sheet](#26-table)
 
 ## Extensions
 ### 1. GADTs
