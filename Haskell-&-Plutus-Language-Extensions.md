@@ -366,7 +366,7 @@ Explicitly apply types in functions like `toData`, `fromData`.
 ```haskell
 PlutusTx.toData @MyDatum datum
 ```
-### 26. Summary Table Cheat Sheet
+### 26. table
 
 <html>
 <body>
