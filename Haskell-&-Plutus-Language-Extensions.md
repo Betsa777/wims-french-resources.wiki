@@ -366,34 +366,50 @@ Explicitly apply types in functions like `toData`, `fromData`.
 ```haskell
 PlutusTx.toData @MyDatum datum
 ```
-### 26. table
+### 26. Summary Table Cheat Sheet
+
+<html>
 <body>
-Extension | Usage Example | When to Use | How to Enable | Category | Scope
--- | -- | -- | -- | -- | --
-GADTs | data Expr a where  Lit :: Int -> Expr Int  Add :: Expr Int -> Expr Int -> Expr Int | When you need more precise typing in data constructors (e.g., embedded DSLs). | {-# LANGUAGE GADTs #-} | Type System | Haskell
-TypeFamilies | type family F a :: *type instance F Int = Bool | When you need type-level functions associated with type classes. | {-# LANGUAGE TypeFamilies #-} | Type System | Haskell
-MultiParamTypeClasses | class Convertible a b where  convert :: a -> b | When a type class logically relates more than one type. | {-# LANGUAGE MultiParamTypeClasses #-} | Type Classes | Haskell
-FunctionalDependencies | class Convertible a b \| a -> b where  convert :: a -> b | To help GHC infer types in multi-parameter type classes. | {-# LANGUAGE FunctionalDependencies #-} | Type Classes | Haskell
-DataKinds | data Nat = Zero \| Succ Natdata Vec (n :: Nat) a = ... | For type-level programming with promoted data constructors. | {-# LANGUAGE DataKinds #-} | Type-Level Programming | Haskell
-ViewPatterns | f (length -> 0) = "Empty"f _ = "Not Empty" | When pattern matching requires function application results. | {-# LANGUAGE ViewPatterns #-} | Pattern Matching | Haskell
-PatternSynonyms | pattern Zero <- 0pattern Succ n <- (n + 1) | To simplify or abstract complex patterns. | {-# LANGUAGE PatternSynonyms #-} | Pattern Matching | Haskell
-OverloadedStrings | myText :: TextmyText = "hello" | When using string literals as `Text`, `ByteString`, etc. | {-# LANGUAGE OverloadedStrings #-} | Literals | Haskell
-TemplateHaskell | $(deriveJSON defaultOptions ''MyType) | For compile-time code generation (e.g., JSON derivation). | {-# LANGUAGE TemplateHaskell #-} | Meta-programming | Haskell
-RecordWildCards | printPerson Person{..} = putStrLn name | To reduce boilerplate in record pattern matching. | {-# LANGUAGE RecordWildCards #-} | Records | Haskell
-KindSignatures | data Proxy (a :: *) = Proxy | To explicitly specify the kind of a type parameter. | {-# LANGUAGE KindSignatures #-} | Type-Level Programming | Haskell
-ScopedTypeVariables | f :: forall a. a -> af x = let g :: a -> ag y = y in g x | When you need to reuse type variables across scopes. | {-# LANGUAGE ScopedTypeVariables #-} | Type System | Haskell
-RankNTypes | f :: (forall a. a -> a) -> Int | When you need higher-rank polymorphism in function types. | {-# LANGUAGE RankNTypes #-} | Type System | Haskell
-OverloadedLists | myVec :: Vector IntmyVec = [1, 2, 3] | To allow list literals to work with any `IsList` type. | {-# LANGUAGE OverloadedLists #-} | Literals | Haskell
-DeriveGeneric | data Person = Person String Int deriving (Generic) | To derive `Generic` instance for use with libraries like Aeson. | {-# LANGUAGE DeriveGeneric #-} | Deriving | Haskell
-StandaloneDeriving | deriving instance Show MyType | To derive instances for types declared elsewhere or abstract. | {-# LANGUAGE StandaloneDeriving #-} | Deriving | Haskell
-LambdaCase | f = \case Just x -> x | Nothing -> 0 | For concise anonymous functions with pattern matching. | {-# LANGUAGE LambdaCase #-} | Pattern Matching
-QuasiQuotes | [sql\|SELECT * FROM users\|] | To embed DSLs or formatted literals inside Haskell code. | {-# LANGUAGE QuasiQuotes #-} | Meta-programming | Haskell
-RebindableSyntax | ifThenElse :: Bool -> a -> a -> a | To override built-in Haskell syntax like `if`, `do`, etc. | {-# LANGUAGE RebindableSyntax #-} | Syntax | Haskell
-NamedFieldPuns | greet Person{name} = putStrLn name | When you want to write concise record pattern bindings. | {-# LANGUAGE NamedFieldPuns #-} | Records | Haskell
-NoImplicitPrelude | -- disables standard Preludeimport PlutusTx.Prelude | When working with PlutusTx which provides a custom Prelude. | {-# LANGUAGE NoImplicitPrelude #-} | Prelude Control | Plutus
-TemplateHaskell | $(PlutusTx.makeIsData ''MyDatum) | Required by PlutusTx compiler to generate on-chain data encodings. | {-# LANGUAGE TemplateHaskell #-} | Meta-programming | Plutus
-DeriveAnyClass | data MyDatum = ... deriving (Generic, ToData) | Used to derive PlutusTx typeclass instances like `ToData` and `FromData`. | {-# LANGUAGE DeriveAnyClass #-} | Deriving | Plutus
-DeriveGeneric | data MyDatum = MyDatum Int deriving (Generic) | Needed for `DeriveAnyClass` to derive `ToData` and similar. | {-# LANGUAGE DeriveGeneric #-} | Deriving | Plutus
-TypeApplications | PlutusTx.toData @MyDatum datum | Explicitly apply types in functions like `toData`, `fromData`. | {-# LANGUAGE TypeApplications #-} | Type System | Plutus
+<table border='1'>
+<tr><th>Extension</th><th>Usage Example</th><th>When to Use</th><th>How to Enable</th><th>Category</th><th>Scope</th></tr>
+<tr><td>GADTs</td><td><pre>data Expr a where
+  Lit :: Int -> Expr Int
+  Add :: Expr Int -> Expr Int -> Expr Int</pre></td><td>When you need more precise typing in data constructors (e.g., embedded DSLs).</td><td><code>{-# LANGUAGE GADTs #-}</code></td><td>Type System</td><td>Haskell</td></tr>
+<tr><td>TypeFamilies</td><td><pre>type family F a :: *
+type instance F Int = Bool</pre></td><td>When you need type-level functions associated with type classes.</td><td><code>{-# LANGUAGE TypeFamilies #-}</code></td><td>Type System</td><td>Haskell</td></tr>
+<tr><td>MultiParamTypeClasses</td><td><pre>class Convertible a b where
+  convert :: a -> b</pre></td><td>When a type class logically relates more than one type.</td><td><code>{-# LANGUAGE MultiParamTypeClasses #-}</code></td><td>Type Classes</td><td>Haskell</td></tr>
+<tr><td>FunctionalDependencies</td><td><pre>class Convertible a b | a -> b where
+  convert :: a -> b</pre></td><td>To help GHC infer types in multi-parameter type classes.</td><td><code>{-# LANGUAGE FunctionalDependencies #-}</code></td><td>Type Classes</td><td>Haskell</td></tr>
+<tr><td>DataKinds</td><td><pre>data Nat = Zero | Succ Nat
+data Vec (n :: Nat) a = ...</pre></td><td>For type-level programming with promoted data constructors.</td><td><code>{-# LANGUAGE DataKinds #-}</code></td><td>Type-Level Programming</td><td>Haskell</td></tr>
+<tr><td>ViewPatterns</td><td><pre>f (length -> 0) = "Empty"
+f _ = "Not Empty"</pre></td><td>When pattern matching requires function application results.</td><td><code>{-# LANGUAGE ViewPatterns #-}</code></td><td>Pattern Matching</td><td>Haskell</td></tr>
+<tr><td>PatternSynonyms</td><td><pre>pattern Zero <- 0
+pattern Succ n <- (n + 1)</pre></td><td>To simplify or abstract complex patterns.</td><td><code>{-# LANGUAGE PatternSynonyms #-}</code></td><td>Pattern Matching</td><td>Haskell</td></tr>
+<tr><td>OverloadedStrings</td><td><pre>myText :: Text
+myText = "hello"</pre></td><td>When using string literals as `Text`, `ByteString`, etc.</td><td><code>{-# LANGUAGE OverloadedStrings #-}</code></td><td>Literals</td><td>Haskell</td></tr>
+<tr><td>TemplateHaskell</td><td><pre>$(deriveJSON defaultOptions ''MyType)</pre></td><td>For compile-time code generation (e.g., JSON derivation).</td><td><code>{-# LANGUAGE TemplateHaskell #-}</code></td><td>Meta-programming</td><td>Haskell</td></tr>
+<tr><td>RecordWildCards</td><td><pre>printPerson Person{..} = putStrLn name</pre></td><td>To reduce boilerplate in record pattern matching.</td><td><code>{-# LANGUAGE RecordWildCards #-}</code></td><td>Records</td><td>Haskell</td></tr>
+<tr><td>KindSignatures</td><td><pre>data Proxy (a :: *) = Proxy</pre></td><td>To explicitly specify the kind of a type parameter.</td><td><code>{-# LANGUAGE KindSignatures #-}</code></td><td>Type-Level Programming</td><td>Haskell</td></tr>
+<tr><td>ScopedTypeVariables</td><td><pre>f :: forall a. a -> a
+f x = let g :: a -> a
+g y = y in g x</pre></td><td>When you need to reuse type variables across scopes.</td><td><code>{-# LANGUAGE ScopedTypeVariables #-}</code></td><td>Type System</td><td>Haskell</td></tr>
+<tr><td>RankNTypes</td><td><pre>f :: (forall a. a -> a) -> Int</pre></td><td>When you need higher-rank polymorphism in function types.</td><td><code>{-# LANGUAGE RankNTypes #-}</code></td><td>Type System</td><td>Haskell</td></tr>
+<tr><td>OverloadedLists</td><td><pre>myVec :: Vector Int
+myVec = [1, 2, 3]</pre></td><td>To allow list literals to work with any `IsList` type.</td><td><code>{-# LANGUAGE OverloadedLists #-}</code></td><td>Literals</td><td>Haskell</td></tr>
+<tr><td>DeriveGeneric</td><td><pre>data Person = Person String Int deriving (Generic)</pre></td><td>To derive `Generic` instance for use with libraries like Aeson.</td><td><code>{-# LANGUAGE DeriveGeneric #-}</code></td><td>Deriving</td><td>Haskell</td></tr>
+<tr><td>StandaloneDeriving</td><td><pre>deriving instance Show MyType</pre></td><td>To derive instances for types declared elsewhere or abstract.</td><td><code>{-# LANGUAGE StandaloneDeriving #-}</code></td><td>Deriving</td><td>Haskell</td></tr>
+<tr><td>LambdaCase</td><td><pre>f = \case Just x -> x; Nothing -> 0</pre></td><td>For concise anonymous functions with pattern matching.</td><td><code>{-# LANGUAGE LambdaCase #-}</code></td><td>Pattern Matching</td><td>Haskell</td></tr>
+<tr><td>QuasiQuotes</td><td><pre>[sql|SELECT * FROM users|]</pre></td><td>To embed DSLs or formatted literals inside Haskell code.</td><td><code>{-# LANGUAGE QuasiQuotes #-}</code></td><td>Meta-programming</td><td>Haskell</td></tr>
+<tr><td>RebindableSyntax</td><td><pre>ifThenElse :: Bool -> a -> a -> a</pre></td><td>To override built-in Haskell syntax like `if`, `do`, etc.</td><td><code>{-# LANGUAGE RebindableSyntax #-}</code></td><td>Syntax</td><td>Haskell</td></tr>
+<tr><td>NamedFieldPuns</td><td><pre>greet Person{name} = putStrLn name</pre></td><td>When you want to write concise record pattern bindings.</td><td><code>{-# LANGUAGE NamedFieldPuns #-}</code></td><td>Records</td><td>Haskell</td></tr>
+<tr><td>NoImplicitPrelude</td><td><pre>-- disables standard Prelude
+import PlutusTx.Prelude</pre></td><td>When working with PlutusTx which provides a custom Prelude.</td><td><code>{-# LANGUAGE NoImplicitPrelude #-}</code></td><td>Prelude Control</td><td>Plutus</td></tr>
+<tr><td>TemplateHaskell</td><td><pre>$(PlutusTx.makeIsData ''MyDatum)</pre></td><td>Required by PlutusTx compiler to generate on-chain data encodings.</td><td><code>{-# LANGUAGE TemplateHaskell #-}</code></td><td>Meta-programming</td><td>Plutus</td></tr>
+<tr><td>DeriveAnyClass</td><td><pre>data MyDatum = ... deriving (Generic, ToData)</pre></td><td>Used to derive PlutusTx typeclass instances like `ToData` and `FromData`.</td><td><code>{-# LANGUAGE DeriveAnyClass #-}</code></td><td>Deriving</td><td>Plutus</td></tr>
+<tr><td>DeriveGeneric</td><td><pre>data MyDatum = MyDatum Int deriving (Generic)</pre></td><td>Needed for `DeriveAnyClass` to derive `ToData` and similar.</td><td><code>{-# LANGUAGE DeriveGeneric #-}</code></td><td>Deriving</td><td>Plutus</td></tr>
+<tr><td>TypeApplications</td><td><pre>PlutusTx.toData @MyDatum datum</pre></td><td>Explicitly apply types in functions like `toData`, `fromData`.</td><td><code>{-# LANGUAGE TypeApplications #-}</code></td><td>Type System</td><td>Plutus</td></tr>
+</table>
 </body>
 </html>
