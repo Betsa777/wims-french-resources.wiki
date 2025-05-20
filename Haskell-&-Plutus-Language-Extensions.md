@@ -370,7 +370,7 @@ PlutusTx.toData @MyDatum datum
 
 <html>
 <body>
-<table border='1'>
+<table border='1' style="width:100%;font-size:9px;">
 <tr><th>Extension</th><th>Usage Example</th><th>When to Use</th><th>How to Enable</th><th>Category</th><th>Scope</th></tr>
 <tr><td>GADTs</td><td><pre>data Expr a where
   Lit :: Int -> Expr Int
