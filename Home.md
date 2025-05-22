@@ -68,6 +68,29 @@ The above figures might be revised anytime, keep checking here.
 
 **NOTE**: If you do not meet the above but you are **passionate about learning Cardano Skills**, then be **committed and join** because this will boost your developer skills and make you one of the world's top 5%.
 
+9. Below are free Udemy courses to help you get some basics on computers:
+
+Computer Basics Udemy Courses for Beginners
+---------------------------------------------
+
+https://www.udemy.com/course/build-a-computer-101-free/
+
+https://www.udemy.com/course/computer-architecture-an-introduction/
+
+https://www.udemy.com/course/computer-literacy-essential-applications-for-everyday-use/
+
+https://www.udemy.com/course/programming-101/
+
+10. Cardano Wallets
+--------------------
+
+https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets
+
+11. Cardano Faucet
+------------------
+
+https://docs.cardano.org/cardano-testnets/tools/faucet
+
 ## Output expectation for each qualifying university/college: 
 - at least **20 students complete the journey**
 - each university to produce and show case at least **(2) Real World Applications(RWA) using Haskell Plutus**. Each RWA application must have **Onchain & Offchain** integrated working code on **preproduction testnet**
