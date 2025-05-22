@@ -57,7 +57,7 @@ The above figures might be revised anytime, keep checking here.
 1. The target audience for this project is **university/college students** from First Year to Final Year, Postgraduates, and researchers.  
 2. Students must have or be studying the following: **Mathematics, Logic, Computer Science, Finance, Web Development, proficiency in manipulating Data Structures & Algorithms, Full-stack Development, Software Engineering, and similar fields** or must have these as part of their modules in their disciplines.  
 3. **Very strong research skills** and high commitment to overcome challenges, applying themselves to new technologies without giving up.  
-4. Access to **reliable internet, relevant and effective hardware resources, and a commitment to dedicate many hours to self-paced activities.**  
+4. Access to **reliable internet, relevant and effective hardware resources, and a commitment to dedicate many hours to self-paced activities.**. Many interested students lack Computer/Laptop Hardware Resources and even Data and 5/6G network: Suggestions-Print Material and use paper and pen (The old school)
 5. University/College details for your profile: Complete this Google [**[Enrollment Form](https://coxygen.co/universities/enrollment.php)**](https://forms.gle/SRfNLuJJ3nFCA9iq9). Information will be kept private and confidential and will be used only for this training and on-chain credential CNFT.  
 6. Knowledge and usage of **Cardano wallets** (Preprod/Preview/Mainnet), secret key management, test ADA; suggested wallets include Nami, Lace, Eternl, and others. For more information, visit:  
    - [[Types of Wallets](https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets)](https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets)  
@@ -198,7 +198,7 @@ Les montants ci-dessus peuvent être révisés à tout moment, veuillez consulte
 1. Le public cible de ce projet est **les étudiants d’universités/collèges** de la première à la dernière année, les postgraduates et les chercheurs.  
 2. Les étudiants doivent avoir étudié ou être en train d’étudier les matières suivantes : **Mathématiques, Logique, Informatique, Finance, Développement Web, Structures de données et Algorithmes, Développement Full-stack, Génie logiciel**, ou avoir ces modules dans leur programme.  
 3. **Excellentes compétences en recherche** et un fort engagement à relever les défis, à s’impliquer dans de nouvelles technologies sans abandonner.  
-4. Accès à **un internet fiable, des ressources matérielles pertinentes et efficaces, et l’engagement à consacrer beaucoup de temps aux activités en autonomie.**  
+4. Accès à **un internet fiable, des ressources matérielles pertinentes et efficaces, et l’engagement à consacrer beaucoup de temps aux activités en autonomie.**  De nombreux étudiants intéressés manquent de ressources matérielles (ordinateur/portable) et même d’accès à des données ou à un réseau 5G/6G.Suggestions : fournir des supports imprimés et encourager l’utilisation du papier et du stylo (à l’ancienne).
 5. Détails de l’université/collège pour votre profil : Remplir ce formulaire Google [Enrollment Form](https://coxygen.co/universities/enrollment.php)
 Les informations resteront privées et utilisées uniquement pour cette formation et l’émission d’un certificat on-chain CNFT.  
 6. Connaissances et utilisation des **portefeuilles Cardano** (Preprod/Preview/Mainnet), gestion des clés secrètes, test ADA ; portefeuilles suggérés : Nami, Lace, Eternl, etc. Pour plus d’informations, visitez :  
