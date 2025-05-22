@@ -216,6 +216,29 @@ Les informations resteront privées et utilisées uniquement pour cette formatio
 - each RWA have **property based testing** Haskell Plutus code and implement **Formal source code Proofs**
 - **licensing must be OPEN SOURCE** : MIT 
 
+9. Below are free Udemy courses to help you get some basics on computers:
+
+Computer Basics Udemy Courses for Beginners
+---------------------------------------------
+
+https://www.udemy.com/course/build-a-computer-101-free/
+
+https://www.udemy.com/course/computer-architecture-an-introduction/
+
+https://www.udemy.com/course/computer-literacy-essential-applications-for-everyday-use/
+
+https://www.udemy.com/course/programming-101/
+
+10. Cardano Wallets
+--------------------
+
+https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets
+
+11. Cardano Faucet
+------------------
+
+https://docs.cardano.org/cardano-testnets/tools/faucet
+
 ## F: Haskell Self Paced Interactive Activities
 
 1. [Complete these IOG Haskell activities : 1 - 19](https://github.com/input-output-hk/haskell-course)
