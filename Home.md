@@ -113,7 +113,8 @@ d) [French](https://github.com/besiwims/haskell-course/tree/main/Summurized%20Fr
 1. [Plutus Core Specification](https://aiken-lang.org/resources/plutus-core-specification.pdf)
 1. [COQ Smart Contract Formal Verification Framework - M1](https://www.youtube.com/watch?v=srEPiyU8jQI)
 1. [UntypedPlutusCore Evaluation Machine Cek](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-core/UntypedPlutusCore-Evaluation-Machine-Cek.html)
-## End Optional Chapters [4 - 7] --- END
+
+## Fin des chapitres facultatifs [4 - 7] --- FIN
 
 ## Chapter 4 - 7 Replacement Introduction to Plutus : https://haskell-plutus.gitbook.io/coxygen-global
 
