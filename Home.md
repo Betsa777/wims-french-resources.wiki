@@ -107,11 +107,16 @@ b) [French Version](https://github.com/besiwims/haskell-course/tree/main/lessons
 c) [English](https://haskell.hpmeducation.com/), [Videos](https://www.youtube.com/watch?v=Sd3plC985Pw&list=PLAoT_AQC5nO_2bMR85RJksJgcKlvIRKRQ&index=1)
 d) [French](https://github.com/besiwims/haskell-course/tree/main/Summurized%20French%20lessons)
 
+## Chapters below are optional : Chapter [4 - 7] --- START
 1. [Cardano Architecture](https://www.youtube.com/watch?v=PKzkzqUB8e0) | [Cardano Blockchain Certified Associate (CBCA) from Cardano Foundation](https://academy.cardanofoundation.org/cbca)
 1. [IntersectMBO Plutus User Guide](https://plutus.cardano.intersectmbo.org/docs/)
 1. [Plutus Core Specification](https://aiken-lang.org/resources/plutus-core-specification.pdf)
 1. [COQ Smart Contract Formal Verification Framework - M1](https://www.youtube.com/watch?v=srEPiyU8jQI)
 1. [UntypedPlutusCore Evaluation Machine Cek](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-core/UntypedPlutusCore-Evaluation-Machine-Cek.html)
+## End Optional Chapters [4 - 7] --- END
+
+## Chapter 4 - 7 Replacement Introduction to Plutus : https://haskell-plutus.gitbook.io/coxygen-global
+
 1. [Plutus Ledger APIs : V1, V2, V3](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-ledger-api/),[PlutusTx Prelude](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-tx/PlutusTx-Prelude.html)
 1. [Smart Contract Guided Tutorials Weeks(1-8,10)](https://plutus-pioneer-program.readthedocs.io/en/latest/index.html) Skip sections on : a) Use of Playground for testing, b) Plutus Application Backend(PAB)
 1. [Videos Plutus Pioneer Program Iteration 4 IOG Academy(Lecture 1 - 10)](https://github.com/input-output-hk/plutus-pioneer-program)
@@ -249,11 +254,18 @@ b) [French Version](https://github.com/besiwims/haskell-course/tree/main/lessons
 c) [English](https://haskell.hpmeducation.com/), [Videos](https://www.youtube.com/watch?v=Sd3plC985Pw&list=PLAoT_AQC5nO_2bMR85RJksJgcKlvIRKRQ&index=1)
 d) [French](https://github.com/besiwims/haskell-course/tree/main/Summurized%20French%20lessons)
 
+## Les chapitres ci-dessous sont facultatifs : Chapitre [4 - 7] --- START
+
 1. [Cardano Architecture](https://www.youtube.com/watch?v=PKzkzqUB8e0) | [Cardano Blockchain Certified Associate (CBCA) from Cardano Foundation](https://academy.cardanofoundation.org/cbca)  
 1. [IntersectMBO Plutus User Guide](https://plutus.cardano.intersectmbo.org/docs/)
 1. [Plutus Core Specification](https://aiken-lang.org/resources/plutus-core-specification.pdf)
 1. [COQ Smart Contract Formal Verification Framework - M1](https://www.youtube.com/watch?v=srEPiyU8jQI)
 1. [UntypedPlutusCore Evaluation Machine Cek](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-core/UntypedPlutusCore-Evaluation-Machine-Cek.html)
+
+## Les chapitres ci-dessous sont facultatifs : Chapitre [4 - 7] --- FIN
+
+## Chapter 4 - 7 Replacement Introduction to Plutus : https://coxygen-global-haskell-plutus-fr.gitbook.io/coxygen-global-haskell-plutus-french
+
 1. [Plutus Ledger APIs : V1, V2, V3](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-ledger-api/),[PlutusTx Prelude](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-tx/PlutusTx-Prelude.html) 
 1. [Smart Contract Guided Tutorials Weeks(1-8,10)](https://plutus-pioneer-program.readthedocs.io/en/latest/index.html) Skip sections on : a) Use of Playground for testing, b) Plutus Application Backend(PAB)  
 1. [Videos Plutus Pioneer Program Iteration 4 IOG Academy(Lecture 1 - 10)](https://github.com/input-output-hk/plutus-pioneer-program) 
