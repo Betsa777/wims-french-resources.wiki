@@ -81,6 +81,13 @@ https://www.udemy.com/course/computer-literacy-essential-applications-for-everyd
 
 https://www.udemy.com/course/programming-101/
 
+html
+- https://www.tutorialspoint.com/html/index.htm
+css
+- https://www.tutorialspoint.com/css/index.htm
+javaScript
+- https://www.tutorialspoint.com/javascript/index.htm
+
 10. Cardano Wallets
 --------------------
 
@@ -234,6 +241,13 @@ https://www.udemy.com/course/computer-architecture-an-introduction/
 https://www.udemy.com/course/computer-literacy-essential-applications-for-everyday-use/
 
 https://www.udemy.com/course/programming-101/
+
+html
+- https://www.tutorialspoint.com/html/index.htm
+css
+- https://www.tutorialspoint.com/css/index.htm
+javaScript
+- https://www.tutorialspoint.com/javascript/index.htm
 
 10. Cardano Wallets
 --------------------
