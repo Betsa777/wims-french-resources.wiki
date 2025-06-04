@@ -265,9 +265,9 @@ https://docs.cardano.org/cardano-testnets/tools/faucet
 a) [English Version](https://github.com/besiwims/haskell-course)
 b) [French Version](https://github.com/besiwims/haskell-course/tree/main/lessons-french)
 
-1. (II) Or Complete Dostrelith(dostrelith678) Short Simplified Haskell Tutorials
-c) [English](https://haskell.hpmeducation.com/), [Videos](https://www.youtube.com/watch?v=Sd3plC985Pw&list=PLAoT_AQC5nO_2bMR85RJksJgcKlvIRKRQ&index=1)
-d) [French](https://github.com/besiwims/haskell-course/tree/main/Summurized%20French%20lessons)
+1. (II) Or Complete Dostrelith(dostrelith678) Courts didacticiels Haskell simplifiés
+c) [French](https://github.com/besiwims/haskell-course/tree/main/Summurized%20French%20lessons), 
+[Videos](https://www.youtube.com/watch?v=Sd3plC985Pw&list=PLAoT_AQC5nO_2bMR85RJksJgcKlvIRKRQ&index=1)
 
 ## Les chapitres ci-dessous sont facultatifs : Chapitre [4 - 7] --- START
 
