@@ -3,6 +3,10 @@
 
 The above picture is for the First Plutus Pioneer Program under Dr Lars. All the developers there were hard workers. Let us put more effort and be future Cardano Key Engineers!
 
+[00. Program Overview ‐ English Version](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English-Version)
+
+[00. Aperçu du programme ‐ French Version](https://github.com/wimsio/universities/wiki/00.-Aper%C3%A7u-du-programme-%E2%80%90-French-Version)
+
 # 1. Language : English
 
 ![image](https://github.com/user-attachments/assets/0c55384d-ef99-4b9a-8c04-31e64a87f7ae)
@@ -121,7 +125,7 @@ d) [French](https://github.com/besiwims/haskell-course/tree/main/Summurized%20Fr
 1. [COQ Smart Contract Formal Verification Framework - M1](https://www.youtube.com/watch?v=srEPiyU8jQI)
 1. [UntypedPlutusCore Evaluation Machine Cek](https://plutus.cardano.intersectmbo.org/haddock/latest/plutus-core/UntypedPlutusCore-Evaluation-Machine-Cek.html)
 
-## Fin des chapitres facultatifs [4 - 7] --- FIN
+## The chapters below are optional: Chapter [4 - 7] --- END
 
 ## Chapter 4 - 7 Replacement Introduction to Plutus : https://haskell-plutus.gitbook.io/coxygen-global
 
@@ -164,6 +168,8 @@ By Bernard Sibanda 10-01-2025 - cto@wims.io, cto@coxygen.co, +27 73 182 0631 dic
 Vous êtes tous les bienvenus au programme Haskell Plutus pour Universités/Collèges.
 
 [Code It Right With Plutus Code : Music & Dance Challenge for Universities/Collegues Students](https://www.youtube.com/watch?v=lQ8Yj5tcPVo)
+
+[00. Aperçu du programme ‐ French Version](https://github.com/wimsio/universities/wiki/00.-Aper%C3%A7u-du-programme-%E2%80%90-French-Version)
 
 ## A: Introduction
 
