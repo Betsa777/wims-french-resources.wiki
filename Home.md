@@ -86,7 +86,7 @@ Once more, you are all welcome to the Haskell Plutus for Universities/Colleges.
 
    **🗂 Requirements:**
 
-    1. Complete Course A, B, or C.  
+    1. Complete Course A or B or C. A is for beginners. B is for developers who are new to Cardano. C is for Cardano Smart Contract Engineers 
     2. Course B requires completion of all A modules; completed A modules are credited in B and C.  
     3. Course C requires completion of all A and B modules; completed A and B modules are credited in C.  
     4. Candidates are free to start at any level; recommendation is to start from A, then B, then C (commercialization).  
