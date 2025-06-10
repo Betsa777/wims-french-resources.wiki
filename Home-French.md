@@ -1,4 +1,4 @@
-[Home-French](https://github.com/wimsio/universities/wiki/Home-French)
+[Home-English](https://github.com/wimsio/universities/wiki/)
 
 ![image](https://github.com/user-attachments/assets/89baab6f-2167-45ce-8179-765e77b896f5)
 
