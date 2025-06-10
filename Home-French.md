@@ -72,24 +72,26 @@ Encore une fois, vous êtes tous les bienvenus à Haskell Plutus pour les univer
     8. https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets  
 11. [Cardano Faucet – Get Free test ADA](https://docs.cardano.org/cardano-testnets/tools/faucet)
 
-### Catalyst Output Expectations
+  **Catalyst Output Expectations**
 
-1. Au moins **20 étudiants** doivent terminer le parcours.  
-2. Chaque université produit et présente au moins **2 Real World Applications (RWA)** utilisant Haskell Plutus — avec code on-chain et off-chain intégré sur testnet préprod.  
-3. Chaque RWA inclut des **tests basés sur les propriétés** et des **preuves formelles du code source**.  
-4. La licence doit être **open source (MIT)**.  
+  1. Au moins **20 étudiants** doivent terminer le parcours.  
+  2. Chaque université produit et présente au moins **2 Real World Applications (RWA)** utilisant Haskell Plutus — avec code on-chain et 
+     off-chain intégré sur testnet préprod.  
+  3. Chaque RWA inclut des **tests basés sur les propriétés** et des **preuves formelles du code source**.  
+  4. La licence doit être **open source (MIT)**.  
 
 ## F : Activités interactives auto-rythmées Haskell Plutus
 
-### 🗂 Structure du cours
+  **🗂 Structure du cours**
 
-### Exigences :
+  **🗂 Exigences :**
 
-1. Compléter le cours A, B ou C.  
-2. Le cours B nécessite l’achèvement de tous les modules A ; les modules A complétés sont crédités dans B et C.  
-3. Le cours C nécessite l’achèvement de tous les modules A et B ; les modules A et B complétés sont crédités dans C.  
-4. Les candidats peuvent commencer à n’importe quel niveau ; il est recommandé de débuter par A, puis B, puis C (commercialisation).  
-5. Pour plus de détails, voir [Program Overview](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English-Version).
+   1. Compléter le cours A, B ou C.  
+   2. Le cours B nécessite l’achèvement de tous les modules A ; les modules A complétés sont crédités dans B et C.  
+   3. Le cours C nécessite l’achèvement de tous les modules A et B ; les modules A et B complétés sont crédités dans C.  
+   4. Les candidats peuvent commencer à n’importe quel niveau ; il est recommandé de débuter par A, puis B, puis C (commercialisation).  
+   5. Pour plus de détails, voir [Program Overview](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English- 
+      Version).
 
 ### 🔰 Course A: Beginners Credentials (CG-BHP-OC)
 
