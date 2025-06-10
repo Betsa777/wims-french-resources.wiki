@@ -1,5 +1,4 @@
-
-# 2. Language : French
+[Home English](https://github.com/wimsio/universities/wiki)
 
 ![image](https://github.com/user-attachments/assets/0c55384d-ef99-4b9a-8c04-31e64a87f7ae)
 
