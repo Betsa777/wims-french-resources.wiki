@@ -86,7 +86,8 @@ Encore une fois, vous êtes tous les bienvenus à Haskell Plutus pour les univer
 
   **🗂 Exigences :**
 
-   1. Compléter le cours A, B ou C.  
+   1. Compléter le cours A, B ou C. A est pour les débutants. B est destiné aux développeurs qui sont nouveaux sur Cardano. C comme Cardano 
+      Smart Contract Engineers 
    2. Le cours B nécessite l’achèvement de tous les modules A ; les modules A complétés sont crédités dans B et C.  
    3. Le cours C nécessite l’achèvement de tous les modules A et B ; les modules A et B complétés sont crédités dans C.  
    4. Les candidats peuvent commencer à n’importe quel niveau ; il est recommandé de débuter par A, puis B, puis C (commercialisation).  
