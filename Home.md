@@ -4,231 +4,185 @@
 
 The above picture is for the First Plutus Pioneer Program under Dr Lars. All the developers there were hard workers. Let us put more effort and be future Cardano Key Engineers!
 
-[00. Program Overview ‐ English Version](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English-Version)
+[00. Program Overview – English Version](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English-Version)  
+[00. Aperçu du programme – French Version](https://github.com/wimsio/universities/wiki/00.-Aper%C3%A7u-du-programme-%E2%80%90-French-Version)
 
-[00. Aperçu du programme ‐ French Version](https://github.com/wimsio/universities/wiki/00.-Aper%C3%A7u-du-programme-%E2%80%90-French-Version)
-
-# 1. Language : English
+## 1. Language : English
 
 ![image](https://github.com/user-attachments/assets/0c55384d-ef99-4b9a-8c04-31e64a87f7ae)
 
-Once more,you are all welcome to the Haskell Plutus for Universities/Colleges. 
+Once more, you are all welcome to the Haskell Plutus for Universities/Colleges.
 
-[Code It Right With Plutus Code : Music & Dance Challenge for Universities/Collegues Students](https://www.youtube.com/watch?v=lQ8Yj5tcPVo)
+[Code It Right With Plutus Code : Music & Dance Challenge for Universities/Colleges Students](https://www.youtube.com/watch?v=lQ8Yj5tcPVo)
 
-## A: Introduction
+### A. Introduction
 
-We are currently **running a project approved under Project Catalyst to onboard 16 universities globally**. This represents a unique opportunity for your College to be a pioneer and take part in this impactful program. 
+1. We are currently **running a project approved under Project Catalyst to onboard 16 universities globally**. This represents a unique opportunity for your College to be a pioneer and take part in this impactful program.  
+2. Cardano is home to Project Catalyst, the **world’s largest decentralized innovation engine**, designed to solve real-world challenges through community-driven projects.
 
-Cardano is home to Project Catalyst, the **world's largest decentralized innovation engine**, designed to solve real-world challenges through community-driven projects.
+### B. Aim
 
-## B: Aim
+1. Grow the Cardano developer ecosystem and upskill university/college students in Web 3 Cardano Smart Contract development.
 
-The vision of this project is to grow Cardano developer ecosystem and also to upskill universities/colleges students in Web 3 Cardano Smart Contract development.
+### C. Objectives
 
-## C: Ojectives
+1. Students create blockchain assets (e.g., Fungible Tokens, Non-Fungible Tokens).  
+2. Students create on-chain Smart Contracts with Haskell Plutus.  
+3. Students gain basic knowledge of Cardano ecosystem technologies: CIP-1694, Midnight, and Midgard (Hydra).  
+4. Upskill students on problem-solving skills and functional programming.  
+5. Provide live support and collaboration with the Intersect MBO Developer Advocate Program.  
+6. Students contribute to Cardano Open Source Intersect GitHub activities (forks, pull requests, commits, developer experience, etc.).  
+7. Promote Cardano community products and services (funded by community voting), including Cardano Foundation, IOG, Intersect, stake pool operators, Emurgo, Gimbalabs, and global Cardano communities.
 
-* students create blockchain asserts e.g. Fungible Tokens, Non Fungible Tokens
-* students create onchain Smart Contracts with Haskell Plutus
-* students gain basic knowledge of Cardano  ecosystem technologies: CIP1694, Midnight and Midgard(Hydra)
-* upskill students on problem solving skills and functional programming 
-* provide live support and collaboration with Intersect MBO Developer Advoate Program
-* students contribute to Cardano Open Source Intersect github activities(fork, pull requests, commits, developer experince, etc)
-* promote Cardano communities products, services because they funded this by voting for it. Essential communities list is endless but just to mention a few :- Cardano Foundation, IOG, Intersect, Stakepool Operators, Cardano Developers,Emurgo, Gimbalabs, Cardano Communities globally, etc.
+### D. Live Support and Contact Details
 
-## D: Live Support and Contact Details:
+1. Join Telegram for 24/7 live support: https://t.me/coxygenglobal  
+   1. We have established three UTC zones for Haskell Plutus daily sessions:  
+      1. Zone A: –8 to –3 UTC  
+      2. Zone B: 0 to +5 UTC  
+      3. Zone C: +6 to +11 UTC  
+   2. [FreeConferenceCall sessions (login code 676767)](https://www.freeconferencecall.com/wall/coxygen/)  
+   3. [Google Meet sessions](https://meet.google.com/xtr-vxsa-znx)
+2. Join Discord at https://discord.gg/RxrhMgnSb4
+3. Motivational incentives based on open-source Haskell Plutus work and related activities (marketing, coordination, group leaders, etc.); figures in USD but paid in ADA/USDT/fiat where possible:  
+   1. The above figures might be revised anytime—keep checking here.
 
-1. Join telegram for 24/7 live support https://t.me/coxygenglobal
+### E. Pre-requisites
 
-![image](https://github.com/user-attachments/assets/4482d649-ddb9-40d9-9446-154b33dfec2c)
+1. Target audience: **university/college students** from first-year through postgraduate and researchers.  
+2. Must have or be studying **Mathematics, Logic, Computer Science, Finance, Web Development**, proficiency in **Data Structures & Algorithms**, **Full-stack Development**, **Software Engineering**, or related fields.  
+3. **Very strong research skills** and high commitment to overcome challenges without giving up.  
+4. Access to **reliable internet**, effective hardware, and commitment to many hours of self-paced work (print materials & pen/paper suggested if resources are limited).  
+5. Complete the [Enrollment Form](https://forms.gle/SRfNLuJJ3nFCA9iq9) for university/college details (confidential, used for training & on-chain CNFT credential).  
+6. Knowledge and usage of **Cardano wallets** (Preprod/Preview/Mainnet) and secret-key management (e.g., Nami, Lace, Eternl):  
+   1. [Types of Wallets](https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets)  
+   2. [Faucet Tools](https://docs.cardano.org/cardano-testnets/tools/faucet)  
+7. **Extreme Abstract Problem Solving (EABS):** mental stamina for abstract challenges in Haskell, eUTxO, Plutus, Cardano.  
+8. **Developer Environment Management:** install Linux shell, GHC, Nix/Cabal/Stack, GitHub workflows, Docker, WSL, VS Code, online Haskell compilers, CI/CD (peer reviews, PRs, merges, commits, pipelines, deployment).  
+   - **Rationale:** Must be proficient to join any open-source Cardano project.  
+9. Passionate learners without prerequisites are welcome and will gain top-tier Cardano developer skills.  
+10. Free Udemy courses for computer basics (8 hrs):  
+    1. https://www.udemy.com/course/build-a-computer-101-free/  
+    2. https://www.udemy.com/course/computer-architecture-an-introduction/  
+    3. https://www.udemy.com/course/computer-literacy-essential-applications-for-everyday-use/  
+    4. https://www.udemy.com/course/programming-101/  
+    5. https://www.tutorialspoint.com/html/index.htm  
+    6. https://www.tutorialspoint.com/css/index.htm  
+    7. https://www.tutorialspoint.com/javascript/index.htm  
+    8. https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets  
+11. [Cardano Faucet – Get Free test ADA](https://docs.cardano.org/cardano-testnets/tools/faucet)
 
-- We have established three UTC zones for Haskell Plutus daily sessions: A: -8 to -3 UTC, B: 0 to +5 UTC and C: +6 to +11 UTC
+### Catalyst Output Expectations
 
-- [Live session are on freeconference call and link and login code is 676767](https://www.freeconferencecall.com/wall/coxygen/)
-
-- [Live session are on Google Meet call and link](https://meet.google.com/xtr-vxsa-znx)
-
-1. Join discord at https://discord.gg/RxrhMgnSb4
-
-2. Motivational Incentives based on Open Source Haskell Plutus source code and/or related activites(marketing, coordination, group leaders etc): Figures are in $-USD but paid in ADA/USDT/Fiat-where possible.
-
-![image](https://github.com/user-attachments/assets/fb13c479-8ff5-4b49-8c5e-9f2b0f9bdb3e)
- 
-- The above figures might be revised anytime, keep checking here.
-
-## E: Pre-requisites
-
-- **In order to avoid frustrations**, students getting lost, misinformation or confusions, these are the prerequisites:
-
-1. The target audience for this project is **university/college students** from First Year to Final Year, Postgraduates, and researchers.  
-2. Students must have or be studying the following: **Mathematics, Logic, Computer Science, Finance, Web Development, proficiency in manipulating Data Structures & Algorithms, Full-stack Development, Software Engineering, and similar fields** or must have these as part of their modules in their disciplines.  
-3. **Very strong research skills** and high commitment to overcome challenges, applying themselves to new technologies without giving up.  
-4. Access to **reliable internet, relevant and effective hardware resources, and a commitment to dedicate many hours to self-paced activities.**. Many interested students lack Computer/Laptop Hardware Resources and even Data and 5/6G network: Suggestions-Print Material and use paper and pen (The old school)
-5. University/College details for your profile: Complete this Google [**[Enrollment Form](https://coxygen.co/universities/enrollment.php)**](https://forms.gle/SRfNLuJJ3nFCA9iq9). Information will be kept private and confidential and will be used only for this training and on-chain credential CNFT.  
-6. Knowledge and usage of **Cardano wallets** (Preprod/Preview/Mainnet), secret key management, test ADA; suggested wallets include Nami, Lace, Eternl, and others. For more information, visit:  
-   - [[Types of Wallets](https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets)](https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets)  
-   - [[Faucet Tools](https://docs.cardano.org/cardano-testnets/tools/faucet)](https://docs.cardano.org/cardano-testnets/tools/faucet)  
-7. **Extreme Abstract Problem Solving (EABS):** This requires mental stamina, akin to being a mental juggler of infinite abstract objects. Haskell will challenge you in this domain, along with eUTXO, Plutus, Cardano, and other problems that will come your way. Quite often, in videos or presentations, you will hear them say: "it's easy." Take it to mean the opposite!  
-8. **Developer Environment Management:** Install Linux (CLI commands, shell scripting), GHC (Haskell Compiler), Haskell package managers/tools (Nix, Cabal, Stack, etc.), version control (GitHub/Git), Docker, Windows Subsystem for Linux, VS Code editor, online Haskell compilers, and GitHub collaboration (Peer Reviews, Pull Requests, Merging, Commits, Forks, Git commands, Pipelining, Deployment, etc.).  
-   - **Rationale:** Students must be able to work on any open-source Cardano project without constraints or issues. (Cardano Intersect has open-source jobs, both unpaid and paid, as do many other Cardano communities). **Developer tooling and environment setup will not be taught**: All participants must already be proficient in these before joining.
-
-- **NOTE**: If you do not meet the above but you are **passionate about learning Cardano Skills**, then be **committed and join** because this will boost your developer skills and make you one of the world's top 5%.
-
-9. Below are free Udemy courses to help you get some basics on computers for Beginners(8 hours):
-
-- https://www.udemy.com/course/build-a-computer-101-free/
-- https://www.udemy.com/course/computer-architecture-an-introduction/
-- https://www.udemy.com/course/computer-literacy-essential-applications-for-everyday-use/
-- https://www.udemy.com/course/programming-101/
-- https://www.tutorialspoint.com/html/index.htm
-- https://www.tutorialspoint.com/css/index.htm
-- https://www.tutorialspoint.com/javascript/index.htm
-- https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets
-
-10. [Cardano Faucet - Get Free test ADA](https://docs.cardano.org/cardano-testnets/tools/faucet)
-
-- ## Catalyst Output expectation for each qualifying university/college: 
-- at least **20 students complete the journey**
-- each university to produce and show case at least **(2) Real World Applications(RWA) using Haskell Plutus**. Each RWA application must have **Onchain & Offchain** integrated working code on **preproduction testnet**
-- each RWA have **property based testing** Haskell Plutus code and implement **Formal source code Proofs**
-- **licensing must be OPEN SOURCE** : MIT 
+1. At least **20 students** complete the journey.  
+2. Each university produces and showcases at least **2 Real World Applications (RWA)** using Haskell Plutus—with on-chain & off-chain integrated code on preprod testnet.  
+3. Each RWA includes **property-based testing** and **formal source code proofs**.  
+4. Licensing must be **open source (MIT)**.  
 
 ## F: Haskell Self Paced Interactive Activities
 
-- ## 🗂 Course Structure
+### 🗂 Course Structure
 
-- ### Requirements:
+### Requirements:
 
-- complete Course A or B or C.
-- Course B requires that all A modules be completed. If A modules are completed then they get credited in B and C modules.
-- Course C requires that all A and B modules be completed first. If A and B modules are completed then they get credited in C modules.
-- candidates are free to start at any level of their liking and choice. Recommendation is to start from A, progress to B and then rise to C where commercialization is target
+1. Complete Course A, B, or C.  
+2. Course B requires completion of all A modules; completed A modules are credited in B and C.  
+3. Course C requires completion of all A and B modules; completed A and B modules are credited in C.  
+4. Candidates are free to start at any level; recommendation is to start from A, then B, then C (commercialization).  
+5. For more details, see [Program Overview](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English-Version).
 
-- For more explanation and details go to [Program Overview](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English-Version).
+### 🔰 Course A: Beginners Credentials (CG-BHP-OC)
 
-- ### 🔰 Course A: Beginners Credentials (CG-BHP-OC)
+1. **Haskell Theory** – 40%  
+   1. [Haskell Course A - HPM Education](https://haskell.hpmeducation.com/)  
+   2. [Haskell Course B - IOG](https://github.com/besiwims/haskell-course)  
+   3. [Haskell Course C - IOG](https://github.com/input-output-hk/haskell-course-1)  
+2. **Plutus Theory** – 40%  
+   1. [Plutus Pioneer Program (readthedocs)](https://plutus-pioneer-program.readthedocs.io/en/latest/index.html)  
+   2. [Plutus Pioneer Program (GitHub) – 4th iteration](https://github.com/input-output-hk/plutus-pioneer-program/tree/fourth-iteration)  
+   3. [Haskell Plutus Modules Tutorials](https://haskell-plutus.gitbook.io/coxygen-global)  
+3. **Cardano Ecosystem** – 20%  
+   1. [Cardano Architecture (YouTube)](https://www.youtube.com/watch?v=PKzkzqUB8e0)  
+   2. [Cardano Blockchain Certified Associate](https://learn.academy.cardanofoundation.org/landing)  
+   3. [CIP-1694 Celiwe Ngwenya](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20by%20Celiwe%20Ngwenya.pdf)  
+   4. [CIP-1694 Questions – Bernard Sibanda](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20%20Questions%20-%20Bernard%20Sibanda.pdf)  
+   5. [CIP-1694 Answers – Bernard Sibanda](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20Answers%20-%20Bernard%20Sibanda.pdf)  
+   6. [Midnight, ZKP (YouTube)](https://www.youtube.com/watch?v=TxTyAiWF8vI)  
+   7. [What, Why & How Midnight](https://docs.midnight.network/learn/introduction/what-is-midnight/)  
+   8. [Hydra (YouTube)](https://www.youtube.com/watch?v=fCDqW4Wbric)  
+   9. [What, Why & How Hydra](https://hydra.family/head-protocol/docs/protocol-overview)  
+   10. [Cardano Ecosystem Map](https://www.cardanocube.com/cardano-ecosystem-interactive-map)  
+   11. [What, Why & How Cardano](https://developers.cardano.org/docs/get-started/)  
+   12. [Cardano.org](https://cardano.org/)
 
-  1. **Haskell Theory** 	– 40%
-  
-  1. [Haskell Course A - HPM Education](https://haskell.hpmeducation.com/)
-  1. [Haskell Course B - IOG](https://github.com/besiwims/haskell-course)
-  1. [Haskell Course C - IOG](https://github.com/input-output-hk/haskell-course-1)
+### ⚙️ Course B: Intermediate Credentials (CG-IHP-OC)
 
-  2. **Plutus Theory** 		– 40%
-  
-  1. [Haskell Plutus Smart Contract IOG](https://plutus-pioneer-program.readthedocs.io/en/latest/index.html)
-  1. [Haskell Plutus Smart Contract IOG](https://github.com/input-output-hk/plutus-pioneer-program/tree/fourth-iteration)
-  1. [Haskell Plutus Modules Tutorials](https://haskell-plutus.gitbook.io/coxygen-global)
-  
-  3. **Cardano Ecosystem** 	– 20%
-  
-  1. [Cardano Architecture](https://www.youtube.com/watch?v=PKzkzqUB8e0)
-  1. [Cardano Blockchain Certified Associate](https://learn.academy.cardanofoundation.org/landing)
-  1. [CIP-1694 Celiwe Ngwenya](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20by%20Celiwe%20Ngwenya.pdf)
-  1. [CIP-1694 Questions Bernard Sibanda](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20%20Questions%20-%20Bernard%20Sibanda.pdf)
-  1. [CIP-1694 Answers Bernard Sibanda](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20Answers%20-%20Bernard%20Sibanda.pdf)
-  1. [Midnight, ZKP](https://www.youtube.com/watch?v=TxTyAiWF8vI)
-  1. [What, Why & How Midnight](https://docs.midnight.network/learn/introduction/what-is-midnight/)
-  1. [Hydra](https://www.youtube.com/watch?v=fCDqW4Wbric)
-  1. [What, Why & How Hydra](https://hydra.family/head-protocol/docs/protocol-overview)
-  1. [Cardano Ecosystem Map](https://www.cardanocube.com/cardano-ecosystem-interactive-map)
-  1. [What, Why & How Cardano](https://developers.cardano.org/docs/get-started/)
-  1. [Cardano](https://cardano.org/)
+1. **Haskell Theory** – 40%  
+   1. [Haskell Course A - HPM Education](https://haskell.hpmeducation.com/)  
+   2. [Haskell Course B - IOG](https://github.com/besiwims/haskell-course)  
+   3. [Haskell Course C - IOG](https://github.com/input-output-hk/haskell-course-1)  
+2. **Plutus Theory** – 40%  
+   1. [Plutus Pioneer Program (readthedocs)](https://plutus-pioneer-program.readthedocs.io/en/latest/index.html)  
+   2. [Plutus Pioneer Program (GitHub) – 4th iteration](https://github.com/input-output-hk/plutus-pioneer-program/tree/fourth-iteration)  
+   3. [Haskell Plutus Modules Tutorials](https://haskell-plutus.gitbook.io/coxygen-global)  
+3. **Cardano Ecosystem** – 20%  
+   1. [Cardano Architecture (YouTube)](https://www.youtube.com/watch?v=PKzkzqUB8e0)  
+   2. [Cardano Blockchain Certified Associate](https://learn.academy.cardanofoundation.org/landing)  
+   3. [CIP-1694 Celiwe Ngwenya](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20by%20Celiwe%20Ngwenya.pdf)  
+   4. [CIP-1694 Questions – Bernard Sibanda](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20%20Questions%20-%20Bernard%20Sibanda.pdf)  
+   5. [CIP-1694 Answers – Bernard Sibanda](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20Answers%20-%20Bernard%20Sibanda.pdf)  
+   6. [Midnight, ZKP (YouTube)](https://www.youtube.com/watch?v=TxTyAiWF8vI)  
+   7. [What, Why & How Midnight](https://docs.midnight.network/learn/introduction/what-is-midnight/)  
+   8. [Hydra (YouTube)](https://www.youtube.com/watch?v=fCDqW4Wbric)  
+   9. [What, Why & How Hydra](https://hydra.family/head-protocol/docs/protocol-overview)  
+   10. [Cardano Ecosystem Map](https://www.cardanocube.com/cardano-ecosystem-interactive-map)  
+   11. [What, Why & How Cardano](https://developers.cardano.org/docs/get-started/)  
+   12. [Cardano.org](https://cardano.org/)  
+4. **Haskell Practicals** – 20%  
+   1. [Haskell Practical Tasks Chapter 1–19](https://github.com/wimsio/universities/wiki/01.-HC1-%E2%80%90-Haskell-Chapter-1-Practical-Tasks:-Introduction)  
+   2. [Haskell Practical Tasks – HPM Education](https://haskell.hpmeducation.com/)  
+5. **Plutus Practicals** – 30%  
+   1. [Plutus Practicals – Marathons](https://github.com/wimsio/universities/wiki/Plutus-Practical-Examples(Marathons))  
+   2. [Plutus PPP4 – IOG](https://github.com/input-output-hk/plutus-pioneer-program/tree/fourth-iteration/code)  
+   3. [Kuber IDE](https://kuberide.com/kuber/login/?state=/ide)
 
-- ### ⚙️ Course B: Intermediate Credentials (CG-IHP-OC)
+### 🚀 Course C: Advanced Credentials (CG-AHP-OC)
 
-  1. **Haskell Theory** 	– 40%
-  
-  1. [Haskell Course A - HPM Education](https://haskell.hpmeducation.com/)
-  1. [Haskell Course B - IOG](https://github.com/besiwims/haskell-course)
-  1. [Haskell Course C - IOG](https://github.com/input-output-hk/haskell-course-1)
-
-  2. **Plutus Theory** 		– 40%
-  
-  1. [Haskell Plutus Smart Contract IOG](https://plutus-pioneer-program.readthedocs.io/en/latest/index.html)
-  1. [Haskell Plutus Smart Contract IOG](https://github.com/input-output-hk/plutus-pioneer-program/tree/fourth-iteration)
-  1. [Haskell Plutus Modules Tutorials](https://haskell-plutus.gitbook.io/coxygen-global)
-  
-  3. **Cardano Ecosystem** 	– 20%
-  
-  1. [Cardano Architecture](https://www.youtube.com/watch?v=PKzkzqUB8e0)
-  1. [Cardano Blockchain Certified Associate](https://learn.academy.cardanofoundation.org/landing)
-  1. [CIP-1694 Celiwe Ngwenya](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20by%20Celiwe%20Ngwenya.pdf)
-  1. [CIP-1694 Questions Bernard Sibanda](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20%20Questions%20-%20Bernard%20Sibanda.pdf)
-  1. [CIP-1694 Answers Bernard Sibanda](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20Answers%20-%20Bernard%20Sibanda.pdf)
-  1. [Midnight, ZKP](https://www.youtube.com/watch?v=TxTyAiWF8vI)
-  1. [What, Why & How Midnight](https://docs.midnight.network/learn/introduction/what-is-midnight/)
-  1. [Hydra](https://www.youtube.com/watch?v=fCDqW4Wbric)
-  1. [What, Why & How Hydra](https://hydra.family/head-protocol/docs/protocol-overview)
-  1. [Cardano Ecosystem Map](https://www.cardanocube.com/cardano-ecosystem-interactive-map)
-  1. [What, Why & How Cardano](https://developers.cardano.org/docs/get-started/)
-  1. [Cardano](https://cardano.org/)
-  
-  3. **Haskell Practicals** 	– 20%
-  
-  1. [Haskell Practical Tasks Chapter 1 - Chapter 19](https://github.com/wimsio/universities/wiki/01.-HC1-%E2%80%90-Haskell-Chapter-1-Practical-Tasks:-Introduction)
-  1. [Haskell Practical Tasks HPM Education](https://haskell.hpmeducation.com/)
-  
-  4. **Plutus Practicals** 	– 30%
-  
-  1. [Plutus Practicals - Marathons](https://github.com/wimsio/universities/wiki/Plutus-Practical-Examples(Marathons))
-  1. [Plutus IOG PPP4](https://github.com/input-output-hk/plutus-pioneer-program/tree/fourth-iteration/code)
-  1. [Kuber IDE](https://kuberide.com/kuber/login/?state=/ide)
-
-- ### 🚀 Course C: Advanced Credentials (CG-AHP-OC)
-
-  1. **Haskell Theory** 	– 5%
-  
-  1. [Haskell Course A - HPM Education](https://haskell.hpmeducation.com/)
-  1. [Haskell Course B - IOG](https://github.com/besiwims/haskell-course)
-  1. [Haskell Course C - IOG](https://github.com/input-output-hk/haskell-course-1)
-
-  2. **Plutus Theory** 		– 10%
-  
-  1. [Haskell Plutus Smart Contract IOG](https://plutus-pioneer-program.readthedocs.io/en/latest/index.html)
-  1. [Haskell Plutus Smart Contract IOG](https://github.com/input-output-hk/plutus-pioneer-program/tree/fourth-iteration)
-  1. [Haskell Plutus Modules Tutorials](https://haskell-plutus.gitbook.io/coxygen-global)
-  
-  3. **Cardano Ecosystem** 	– 5%
-  
-  - [Cardano Architecture](https://www.youtube.com/watch?v=PKzkzqUB8e0)
-  - [Cardano Blockchain Certified Associate](https://learn.academy.cardanofoundation.org/landing)
-  - [CIP-1694 Celiwe Ngwenya](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20by%20Celiwe%20Ngwenya.pdf)
-  - [CIP-1694 Questions Bernard Sibanda](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20%20Questions%20-%20Bernard%20Sibanda.pdf)
-  - [CIP-1694 Answers Bernard Sibanda](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20Answers%20-%20Bernard%20Sibanda.pdf)
-  - [Midnight, ZKP](https://www.youtube.com/watch?v=TxTyAiWF8vI)
-  - [What, Why & How Midnight](https://docs.midnight.network/learn/introduction/what-is-midnight/)
-  - [Hydra](https://www.youtube.com/watch?v=fCDqW4Wbric)
-  - [What, Why & How Hydra](https://hydra.family/head-protocol/docs/protocol-overview)
-  - [Cardano Ecosystem Map](https://www.cardanocube.com/cardano-ecosystem-interactive-map)
-  - [What, Why & How Cardano](https://developers.cardano.org/docs/get-started/)
-  - [Cardano](https://cardano.org/)
-  
-  3. **Haskell Practicals** 	– 10%
-  
-  [Haskell Practical Tasks Chapter 1 - Chapter 19](https://github.com/wimsio/universities/wiki/01.-HC1-%E2%80%90-Haskell-Chapter-1-Practical-Tasks:-Introduction)
-  [Haskell Practical Tasks HPM Education](https://haskell.hpmeducation.com/)
-  
-  4. **Plutus Practicals** 	– 20%
-  
-  [Plutus Practicals - Marathons](https://github.com/wimsio/universities/wiki/Plutus-Practical-Examples(Marathons))
-  [Plutus IOG PPP4](https://github.com/input-output-hk/plutus-pioneer-program/tree/fourth-iteration/code)
-  [Kuber IDE](https://kuberide.com/kuber/login/?state=/ide)
-
-  5. **Production dApps** 	– 50%
-  
-  Research, Design, Development, Deployment, Support and Marketing of Real World Decentralized Application with Haskell Plutus as at least 
-  onchain langauge. Application must solve real world problems, be running on mainnet(not testnet because that is for B) with real customers. 
-  This combines entrepreunership and commercialization of dApps as opposed to  creating dummy white elephant dApps which rot on github. 
-  Source code licence : MIT and must be available on github. Marketing, Promotion and support of the commercialized dApp using Haskell Plutus 
-  onchain is a must.
-
-  Below are marks weighting for Certificate Completion:
-
- 1 Real World App on Mainnet - 10%
- 1 Users of RWA - 1000 plus - 40%
- 1 Sustainability, Scalability, Security, Support - 30%
- 1 Innovativeness, Robust, Decentralized, etc - 20%
+1. **Haskell Theory** – 5%  
+   1. [Haskell Course A - HPM Education](https://haskell.hpmeducation.com/)  
+   2. [Haskell Course B - IOG](https://github.com/besiwims/haskell-course)  
+   3. [Haskell Course C - IOG](https://github.com/input-output-hk/haskell-course-1)  
+2. **Plutus Theory** – 10%  
+   1. [Plutus Pioneer Program (readthedocs)](https://plutus-pioneer-program.readthedocs.io/en/latest/index.html)  
+   2. [Plutus Pioneer Program (GitHub) – 4th iteration](https://github.com/input-output-hk/plutus-pioneer-program/tree/fourth-iteration)  
+   3. [Haskell Plutus Modules Tutorials](https://haskell-plutus.gitbook.io/coxygen-global)  
+3. **Cardano Ecosystem** – 5%  
+   1. [Cardano Architecture (YouTube)](https://www.youtube.com/watch?v=PKzkzqUB8e0)  
+   2. [Cardano Blockchain Certified Associate](https://learn.academy.cardanofoundation.org/landing)  
+   3. [CIP-1694 Celiwe Ngwenya](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20by%20Celiwe%20Ngwenya.pdf)  
+   4. [CIP-1694 Questions – Bernard Sibanda](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20%20Questions%20-%20Bernard%20Sibanda.pdf)  
+   5. [CIP-1694 Answers – Bernard Sibanda](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20Answers%20-%20Bernard%20Sibanda.pdf)  
+   6. [Midnight, ZKP (YouTube)](https://www.youtube.com/watch?v=TxTyAiWF8vI)  
+   7. [What, Why & How Midnight](https://docs.midnight.network/learn/introduction/what-is-midnight/)  
+   8. [Hydra (YouTube)](https://www.youtube.com/watch?v=fCDqW4Wbric)  
+   9. [What, Why & How Hydra](https://hydra.family/head-protocol/docs/protocol-overview)  
+   10. [Cardano Ecosystem Map](https://www.cardanocube.com/cardano-ecosystem-interactive-map)  
+   11. [What, Why & How Cardano](https://developers.cardano.org/docs/get-started/)  
+   12. [Cardano.org](https://cardano.org/)  
+4. **Haskell Practicals** – 10%  
+   1. [Haskell Practical Tasks Chapter 1–19](https://github.com/wimsio/universities/wiki/01.-HC1-%E2%80%90-Haskell-Chapter-1-Practical-Tasks:-Introduction)  
+   2. [Haskell Practical Tasks – HPM Education](https://haskell.hpmeducation.com/)  
+5. **Plutus Practicals** – 20%  
+   1. [Plutus Practicals – Marathons](https://github.com/wimsio/universities/wiki/Plutus-Practical-Examples(Marathons))  
+   2. [Plutus PPP4 – IOG](https://github.com/input-output-hk/plutus-pioneer-program/tree/fourth-iteration/code)  
+   3. [Kuber IDE](https://kuberide.com/kuber/login/?state=/ide)  
+6. **Production dApps** – 50%  
+   Research, design, development, deployment, support and marketing of real-world dApps on mainnet. Must solve real problems, run on mainnet with real customers, combine entrepreneurship and commercialization; source code must be MIT-licensed and on GitHub; includes marketing, promotion, and support.  
+   **Mark weightings for certificate completion:**  
+   1. Real World App on Mainnet – 10%  
+   2. Users of RWA (1,000+) – 40%  
+   3. Sustainability, Scalability, Security, Support – 30%  
+   4. Innovativeness, Robustness, Decentralization, etc. – 20%
 
 ## G: Optional Cardano Upgrades:
 
@@ -250,7 +204,6 @@ The vision of this project is to grow Cardano developer ecosystem and also to up
 - [ATLAS PAB](https://atlas-app.io/getting-started)
 
 ------------------------------------------------------------------------------------------------------
-
 
 By Bernard Sibanda 10-01-2025 - cto@wims.io, cto@coxygen.co, +27 73 182 0631 dicord : @wims5274, X: @wimscardano, telegram : @coxygenglobal
 
