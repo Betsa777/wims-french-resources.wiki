@@ -74,31 +74,20 @@ The above figures might be revised anytime, keep checking here.
 
 9. Below are free Udemy courses to help you get some basics on computers:
 
-Computer Basics Udemy Courses for Beginners
----------------------------------------------
+Computer Basics Short Courses for Beginners(8 hours)
+----------------------------------------------------
 
-https://www.udemy.com/course/build-a-computer-101-free/
-
-https://www.udemy.com/course/computer-architecture-an-introduction/
-
-https://www.udemy.com/course/computer-literacy-essential-applications-for-everyday-use/
-
-https://www.udemy.com/course/programming-101/
-
-html
+- https://www.udemy.com/course/build-a-computer-101-free/
+- https://www.udemy.com/course/computer-architecture-an-introduction/
+- https://www.udemy.com/course/computer-literacy-essential-applications-for-everyday-use/
+- https://www.udemy.com/course/programming-101/
 - https://www.tutorialspoint.com/html/index.htm
-css
 - https://www.tutorialspoint.com/css/index.htm
-javaScript
 - https://www.tutorialspoint.com/javascript/index.htm
+- https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets
 
-10. Cardano Wallets
---------------------
-
-https://docs.cardano.org/about-cardano/new-to-cardano/types-of-wallets
-
-11. Cardano Faucet
-------------------
+10. Cardano Faucet - Get Free test ADA
+--------------------------------------
 
 https://docs.cardano.org/cardano-testnets/tools/faucet
 
