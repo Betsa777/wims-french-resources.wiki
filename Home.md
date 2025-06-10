@@ -61,7 +61,7 @@ Once more, you are all welcome to the Haskell Plutus for Universities/Colleges.
 8. **Developer Environment Management:** install Linux shell, GHC, Nix/Cabal/Stack, GitHub workflows, Docker, WSL, VS Code, online Haskell compilers, CI/CD (peer reviews, PRs, merges, commits, pipelines, deployment).  
    - **Rationale:** Must be proficient to join any open-source Cardano project.  
 9. Passionate learners without prerequisites are welcome and will gain top-tier Cardano developer skills.  
-10. Free Udemy courses for computer basics (8 hrs):  
+10. Free courses for computer beginners (8 hrs):  
     1. https://www.udemy.com/course/build-a-computer-101-free/  
     2. https://www.udemy.com/course/computer-architecture-an-introduction/  
     3. https://www.udemy.com/course/computer-literacy-essential-applications-for-everyday-use/  
