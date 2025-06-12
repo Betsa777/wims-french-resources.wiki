@@ -92,6 +92,7 @@ Once more, you are all welcome to the Haskell Plutus for Universities/Colleges.
     4. Candidates are free to start at any level; recommendation is to start from A, then B, then C (commercialization).  
     5. For more details, see [Program Overview](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English- 
        Version).
+  [Courses Detailed Descriptions](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English-Version)
 
 ### 🔰 Course A: Beginners Credentials (CG-BHP-OC)
 
