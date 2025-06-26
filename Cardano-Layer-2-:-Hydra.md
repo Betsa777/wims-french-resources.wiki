@@ -205,3 +205,14 @@ Expect `TxValid` and `SnapshotConfirmed` events.
 * **Preprod Network**: A public Cardano test network used for development and testing without real ADA.
 * **API Port**: The HTTP/WebSocket port on which the `hydra-node` exposes its API.
 * **Fanout**: The process of distributing final head balances back on‐chain after closing a head.
+
+References:
+
+1. Hydra Documentation
+[Hydra Documentation](https://hydra.family/head-protocol/docs/tutorial?role=bob&system=linux#prerequisites)
+
+2. Hydra – Cardano’s solution for ultimate Layer 2 scalability
+[Hydra – Cardano’s solution for ultimate Layer 2 scalability](https://iohk.io/en/blog/posts/2021/09/17/hydra-cardano-s-solution-for-ultimate-scalability/)
+https://iohk.io/en/blog/posts/2021/09/17/hydra-cardano-s-solution-for-ultimate-scalability/?__cf_chl_tk=BpSz_dITTNNYh2BQShDtjAO2ngV2t_1Zawt3d1lIrLQ-1750956197-1.0.1.1-DBpUGIm1vHXe58Zo8o8kblhIEgY47uHAl7PupuD4cfw
+
+
