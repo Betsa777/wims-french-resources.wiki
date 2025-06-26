@@ -10,7 +10,8 @@
 8. Closing the Hydra Head
 9. Glossary of Terms
 
----
+1. Hydra Documentation
+[Hydra Documentation](https://hydra.family/head-protocol/docs/tutorial?role=bob&system=linux#prerequisites)
 
 **1. Introduction**
 Hydra is a layer‑2 scaling solution for Cardano that uses off‑chain state channels (Hydra Heads) to boost throughput and minimize costs while preserving the security of the base chain.
