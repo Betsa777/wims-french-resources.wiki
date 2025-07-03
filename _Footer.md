@@ -16,6 +16,8 @@
 * Coxygen Global Universities: [https://coxygen.co/universities](https://coxygen.co/universities)
 * WIMS Cardano Global: [https://cardano.wims.io/](https://cardano.wims.io)
 * Cardano Africa Live: [https://cardanoafrica.live/](https://cardanoafrica.live)
+* WIMS Cardano Videos: [https://www.youtube.com/@wimscardano/videos](https://www.youtube.com/@wimscardano/videos)
+* Cardano Smart Contract Videos: [https://www.youtube.com/@coxygen/videos](https://www.youtube.com/@coxygen/videos)
 
 **Social links:**
 
