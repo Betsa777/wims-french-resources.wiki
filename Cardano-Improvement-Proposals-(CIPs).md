@@ -141,6 +141,111 @@ These CIPs form the backbone of Cardano’s smart‑contract ecosystem, addressi
 [17]: https://cips.cardano.org/cip/CIP-69?utm_source=chatgpt.com "CIP-69 | Script Signature Unification - Cardano"
 [18]: https://cips.cardano.org/cip/CIP-0071?utm_source=chatgpt.com "CIP-0071 | Non-Fungible Token (NFT) Proxy Voting Standard"
 
+# Summary for New People
+
+## What is a CIP?
+
+A **Cardano Improvement Proposal (CIP)** is a structured design document and the formal process by which community members propose, discuss, and record changes or additions to the Cardano ecosystem.
+
+## Why CIPs Matter
+
+* They provide a single, version‑controlled record of design decisions.
+* They ensure transparent community feedback and consensus building.
+* They drive standardization and interoperability across wallets, tools, tokens, metadata, and more.
+
+## CIP Statuses
+
+* **Proposed** – Meets basic requirements and is open for feedback.
+* **Active** – Accepted; criteria from its **Path to Active** have been fulfilled.
+* **Inactive** – Superseded, abandoned, or otherwise withdrawn (reason specified).
+
+## High‑Level Process
+
+1. **Draft & Submit**
+   Authors fork the `cardano-foundation/CIPs` repo, add a Markdown file named `README.md` in a folder like `CIP-my-feature`, include the header preamble and required sections, and open a PR.
+2. **Feedback & Triage**
+   In bi‑weekly editor meetings, draft CIPs are triaged, numbered, and assigned for review. Authors solicit community feedback via GitHub PR comments.
+3. **Review & Merge**
+   Editors ensure content quality, technical soundness, and completeness before merging as **Proposed**. Once its acceptance criteria are met (e.g., implementation released, protocol upgrade live, community adoption), it can be updated to **Active**.
+4. **Implementation**
+   Implementors follow the CIP’s **Implementation Plan** to drive the proposal to production.
+
+## Document Structure
+
+1. **Header Preamble**
+   YAML front matter with metadata (number, title, category, status, authors, implementors, discussion links, creation date, license).
+2. **Abstract**
+   \~200‑word summary of the proposal.
+3. **Motivation**
+   Why the CIP is needed; use cases; problem statement.
+4. **Specification**
+   Detailed technical design (enough to implement without further clarification). Include CDDL schemas for on‑chain data.
+5. **Rationale**
+   Design choices, alternatives considered, backward‑compatibility impacts, evidence of community consensus.
+6. **Path to Active**
+
+   * **Acceptance Criteria** – Observable deliverables or metrics.
+   * **Implementation Plan** – Steps and responsible implementors.
+7. **Optional Sections**
+   Versioning, References, Appendices, Acknowledgements, etc.
+8. **Copyright**
+   Must use an approved license (e.g., Apache‑2.0 for code, CC‑BY‑4.0 for docs).
+
+---
+CIP: ?                            # Number (omit leading zeros until assigned)
+Title: <Short, descriptive title>
+Category: <Meta | Wallets | Tokens | Metadata | Tools | …>
+Status: Proposed | Active | Inactive (<reason>)
+Authors:
+  - Name <email>
+  - Name <email>
+Implementors:
+  - Name <email>                  # or N/A / [] if none
+Discussions:
+  - <GitHub PR or issue URL>
+Created: YYYY-MM-DD
+License: <Apache-2.0 | CC-BY-4.0>
+---
+
+## Abstract
+<!-- ~200‑word summary of the proposal -->
+
+## Motivation
+<!-- Purpose, use cases, stakeholders, problem statement -->
+
+## Specification
+<!-- Technical design in sufficient detail for implementation -->
+<!-- Include CDDL schema if defining on‑chain data -->
+
+## Rationale
+<!-- Justify design decisions, discuss alternatives, compatibility, community feedback -->
+
+## Path to Active
+
+### Acceptance Criteria
+<!-- Observable metrics or deliverables required for activation -->
+
+### Implementation Plan
+<!-- Steps, timelines, and implementor responsibilities -->
+
+## Optional Sections
+
+### Versioning
+<!-- If not covered in Specification -->
+
+### References
+<!-- Citations and links -->
+
+### Appendices
+<!-- Supporting diagrams or schemas -->
+
+### Acknowledgements
+<!-- Contributors and reviewers -->
+
+### Copyright
+This CIP is licensed under <License>.
+
+
 Additional Resource:
 
 [Cardano Improvement Proposals Explained | TCE 94](https://www.youtube.com/watch?v=dnw7k7VKVyo&t=76s)
