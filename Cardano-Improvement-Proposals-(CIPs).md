@@ -140,3 +140,7 @@ These CIPs form the backbone of Cardano’s smart‑contract ecosystem, addressi
 [16]: https://cips.cardano.org/cip/CIP-0106?utm_source=chatgpt.com "CIP-0106 | Web-Wallet Bridge - Multisig wallets"
 [17]: https://cips.cardano.org/cip/CIP-69?utm_source=chatgpt.com "CIP-69 | Script Signature Unification - Cardano"
 [18]: https://cips.cardano.org/cip/CIP-0071?utm_source=chatgpt.com "CIP-0071 | Non-Fungible Token (NFT) Proxy Voting Standard"
+
+Additional Resource:
+
+[Cardano Improvement Proposals Explained | TCE 94](https://www.youtube.com/watch?v=dnw7k7VKVyo&t=76s)
