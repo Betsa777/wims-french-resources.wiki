@@ -1,6 +1,5 @@
 <html><head></head><body>
 
-
 <h1>Prevent Being Hacked and Losing Your Coins</h1>
 <p>Cryptocurrency is powerful but comes with risks. Hackers constantly try to steal your coins by exploiting security mistakes. This tutorial will help you protect your digital assets with simple but effective strategies.</p><br>
 <a href="https://www.youtube.com/watch?v=hX2BWiakO3A&t=126s">Bitcoin's Biggest Theft: How a Miner Lost 25,000 BTC Overnight</a>
