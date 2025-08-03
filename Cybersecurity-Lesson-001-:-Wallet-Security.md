@@ -1,8 +1,11 @@
-<html><head></head><body><p>Got it! Here’s the updated tutorial with numbered titles, a glossary of terms, and examples of <strong>offline wallets in Cardano</strong> included.</p>
-<hr>
+<html><head></head><body>
+
+
 <h1>Prevent Being Hacked and Losing Your Coins</h1>
-<p>Cryptocurrency is powerful but comes with risks. Hackers constantly try to steal your coins by exploiting security mistakes. This tutorial will help you protect your digital assets with simple but effective strategies.</p>
-<hr>
+<p>Cryptocurrency is powerful but comes with risks. Hackers constantly try to steal your coins by exploiting security mistakes. This tutorial will help you protect your digital assets with simple but effective strategies.</p><br>
+<a href="https://www.youtube.com/watch?v=hX2BWiakO3A&t=126s">Bitcoin's Biggest Theft: How a Miner Lost 25,000 BTC Overnight</a>
+<br>
+
 <h2>Table of Contents</h2>
 <ol>
 <li>
@@ -39,7 +42,7 @@
 <p>Glossary of Terms</p>
 </li>
 </ol>
-<hr>
+
 <h2>1. Understand the Risks</h2>
 <ul>
 <li>
@@ -55,7 +58,7 @@
 <p><strong>Human error</strong>: Losing backups, sharing keys, or using weak passwords.</p>
 </li>
 </ul>
-<hr>
+
 <h2>2. Secure Your Private Keys</h2>
 <ul>
 <li>
@@ -71,7 +74,7 @@
 <p>Use encrypted storage if you must keep keys on a computer.</p>
 </li>
 </ul>
-<hr>
+
 <h2>3. Use Strong Passwords and Two-Factor Authentication (2FA)</h2>
 <ul>
 <li>
@@ -84,7 +87,7 @@
 <p>Enable 2FA (Google Authenticator, Authy) on exchange accounts and wallets.</p>
 </li>
 </ul>
-<hr>
+
 <h2>4. Be Wary of Phishing and Scams</h2>
 <ul>
 <li>
@@ -100,7 +103,7 @@
 <p>Never share private keys or passwords with anyone claiming to be “support.”</p>
 </li>
 </ul>
-<hr>
+
 <h2>5. Keep Software and Devices Updated</h2>
 <ul>
 <li>
@@ -110,7 +113,7 @@
 <p>Updates often patch security vulnerabilities.</p>
 </li>
 </ul>
-<hr>
+
 <h2>6. Use Hardware Wallets (Offline Wallets in Cardano)</h2>
 <p>Hardware wallets keep your private keys offline and are the safest way to store cryptocurrency.</p>
 <h3>Examples of Offline Wallets in Cardano:</h3>
@@ -132,7 +135,7 @@ You can create a Cardano wallet offline with tools like Daedalus in offline mode
 A paper wallet is an offline-generated wallet where keys are printed and stored physically, never connected to the internet.</p>
 </li>
 </ul>
-<hr>
+
 <h2>7. Backup Your Wallet Safely</h2>
 <ul>
 <li>
@@ -145,7 +148,7 @@ A paper wallet is an offline-generated wallet where keys are printed and stored 
 <p>Don’t store backups digitally unless encrypted and offline.</p>
 </li>
 </ul>
-<hr>
+
 <h2>8. Be Careful with Public Wi-Fi</h2>
 <ul>
 <li>
@@ -155,7 +158,7 @@ A paper wallet is an offline-generated wallet where keys are printed and stored 
 <p>Use a trusted VPN if you must use public Wi-Fi.</p>
 </li>
 </ul>
-<hr>
+
 <h2>9. Additional Tips</h2>
 <ul>
 <li>
@@ -168,7 +171,7 @@ A paper wallet is an offline-generated wallet where keys are printed and stored 
 <p>Educate yourself continually about new scams and threats.</p>
 </li>
 </ul>
-<hr>
+
 <h2>10. Summary &amp; Checklist</h2>
 
 Security Step | Done ✔ / ❌
@@ -183,7 +186,7 @@ Backup seed phrase safely |  
 Avoid public Wi-Fi without VPN |  
 
 
-<hr>
+
 <h2>11. Glossary of Terms</h2>
 <p><strong>Private Key</strong><br>
 A secret alphanumeric code that gives access to your cryptocurrency wallet. Must be kept private at all times.</p>
@@ -199,5 +202,5 @@ A physical device that securely stores your private keys offline.</p>
 Any cryptocurrency wallet that is not connected to the internet, such as hardware wallets or paper wallets.</p>
 <p><strong>VPN (Virtual Private Network)</strong><br>
 A service that encrypts your internet connection and hides your IP address to increase online privacy.</p>
-<hr>
+
 </body></html>
