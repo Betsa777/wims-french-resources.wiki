@@ -99,7 +99,7 @@ Once more, you are all welcome to the Haskell Plutus for Universities/Colleges.
 ### 🔰 Course A: Beginners Credentials (CG-BHP-OC)
 
 1. **Haskell Theory** – 40%  
-   1. [Haskell Course A - HPM Education](https://haskell.hpmeducation.com/)  
+   1. [Haskell Course A - HPM Education](https://haskell.hpmeducation.com/), [Videos HPM Education Eden Garden Pool](https://www.youtube.com/playlist?list=PLAoT_AQC5nO_2bMR85RJksJgcKlvIRKRQ)  
    2. [Haskell Course B - IOG](https://github.com/besiwims/haskell-course)  
    3. [Haskell Course C - IOG](https://github.com/input-output-hk/haskell-course-1)  
 2. **Plutus Theory** – 40%  
