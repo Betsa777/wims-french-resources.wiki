@@ -250,9 +250,4 @@ Correct guess but no payout : OK
 
 Summary: 5/5 passed
 
-Try extend:
-  • Add a deadline: after some time the funder can reclaim (clawback).
-  • Salt the commitment: store hash(salt ++ secret) to avoid dictionary attacks.
-  • Require the revealer to be paid: assert valuePaidTo for the tx signer.
-  • Replace toyHash with a better one if your environment allows imports.
 ```
