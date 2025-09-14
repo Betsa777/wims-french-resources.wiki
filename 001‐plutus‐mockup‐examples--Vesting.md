@@ -233,8 +233,4 @@ After deadline, wrong signer: OK
 
 Summary: 4/4 passed
 
-Try extend:
-  • Add a 'Clawback' action letting the funder recover after a long time.
-  • Require exact payout (use valuePaidTo) and test amount mismatches.
-  • Model multiple beneficiaries or linear release schedules.
 ```
