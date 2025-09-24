@@ -1,5 +1,9 @@
 # 📘 Cardano Competitiveness & Coxygen Global’s Role
 
+<img width="1280" height="667" alt="Pasted image (29)" src="https://github.com/user-attachments/assets/1ee70bab-e066-4917-821d-dbdd84c44509" />
+
+https://www.youtube.com/watch?v=ZZDMtE552YE&list=RDZZDMtE552YE&start_radio=1
+
 *Author: CTO of Coxygen Global*
 
 ## 📑 Table of Contents
