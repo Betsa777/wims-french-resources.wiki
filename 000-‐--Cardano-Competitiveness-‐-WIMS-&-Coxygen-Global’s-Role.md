@@ -115,7 +115,7 @@ Coxygen Global’s contributions extend beyond theory into real-world pilots. Th
 
 ### 6.4 🚀 Coming Soon
 
-Looking ahead, Coxygen Global is preparing to extend its infrastructure to support additional compiler ecosystems. The **Atlas Coxylib** will allow Atlas-compiled CBOR to integrate seamlessly into Helios workflows, while the **Aiken Coxylib** will provide similar functionality for the Aiken language. These expansions will ensure that developers, regardless of their preferred toolchain, can benefit from Coxylib’s streamlined approach.
+Looking ahead, Coxygen Global is preparing to extend its infrastructure to support additional ecosystems tools. The **Atlas Coxylib** will allow Atlas-compiled CBOR to integrate seamlessly into Helios workflows, while the **Aiken Coxylib** will provide similar functionality for the Aiken language. These expansions will ensure that developers, regardless of their preferred toolchain, can benefit from Coxylib’s streamlined approach.
 
 ## 7) 🏛️ Governance & Community Footprint
 
@@ -147,17 +147,27 @@ Together, these factors position Coxygen Global as a unique bridge between acade
 
 ## 10) 🧩 Alignment with Protocol Initiatives
 
-Coxygen Global’s work complements Cardano’s core protocol initiatives. Its atomic functions and off-chain libraries provide a natural fit for **Hydra**, enabling fast and modular integration with Layer-2 scaling solutions. **Mithril** support for light clients will further ease onboarding in environments like universities, where infrastructure may be limited.
+Coxygen Global’s work complements Cardano’s core protocol initiatives. Its libraries/tools/coming rPAD provide a natural fit for **Hydra**, enabling fast and modular integration with Layer-2 scaling solutions. **Mithril** support for light clients will further ease onboarding in environments like universities, where infrastructure may be limited.
 
 The coming **Leios** parallelization upgrade will enhance the throughput needed for adoption pilots, while **Midnight**’s privacy features are expected to play a central role in sensitive use cases like credential verification. Finally, with its emphasis on asset tokenization, Coxygen Global is well-positioned to contribute once **Bitcoin DeFi sidechains** become mainstream on Cardano.
 
-## 11) 🧪 Risks & Mitigations
+With the rapidly growing number of university and college students, Coxygen Global provides fertile ground for testing Cardano innovations.
 
-Like any ecosystem builder, Coxygen Global faces risks that require careful management. One concern is **key handling**, as some educational demos rely on simplified flows. This is mitigated by promoting **CIP-30 wallet signing** and ensuring all keys are encrypted.
+## 11) 🧪 Challenges
 
-Another risk lies in the reliance on **static fee constants** in tutorials. This is being addressed through plans to add dynamic fee and minimum ADA calculators. **Configuration drift** between testnets and mainnet is mitigated by moving parameters into externalized configuration files. To support developer confidence, **TypeScript typings** are being introduced to improve type safety.
+Like any ecosystem builder, Coxygen Global faces risks that require thoughtful management:
 
-Finally, delays in protocol-level innovations such as Hydra and Midnight could affect adoption timelines. To offset this, Coxygen Global focuses on **automation, frameworks and libraries**, ensuring that its tools and examples remain relevant regardless of upgrade schedules.
+* **Sustained Support**
+  Ensuring both short- and long-term support is critical to maintaining consistency and building on current achievements.
+
+* **Skepticism and Resistance**
+  Criticism, doubt and fear of the unknown can limit adoption and reduce support. Yet students are ambitious and eager to innovate—Cardano must continue to provide them with opportunities to grow academic talent.
+
+* **Access to Mentorship**
+  Incubation and expert mentorship are vital, but reaching all interested students remains challenging in a global, widely dispersed Cardano community.
+
+* **Cultural and Structural Diversity**
+  Different cultures, time zones, languages and academic levels require patience and adaptability. Building such a foundation takes time—after all, Rome wasn’t built in a day.
 
 ## 12) 📊 KPIs & Metrics
 
@@ -174,11 +184,11 @@ These will help make sure that progress is tracked not just in technology delive
 
 Coxygen Global has laid out a clear 12-month roadmap to scale its contributions.
 
-* **Q4 2025:** Release configuration loader, TypeScript typings and  practical coding recipes for developers.
+* **Q4 2025:** Release frameworks, easy to use tools and  practical coding recipes for developers.
 * **Q1 2026:** Deliver Haskell, Plutus, Helios, Aiken and Atlas adapters, along with developer tool kits for university students and new developers.
-* **Q2 2026:** Launch Hydra-based demonstrations and upgrade Cardano Property Solutions (v2).
-* **Q3 2026:** Pilot Midnight-based credential verification systems, focusing on privacy-preserving education records.
-* **Q4 2026:** Achieve the milestone of certifying over **1,000 new developers** through university and community programs.
+* **Q2 2026:** Launch Hydra-based demonstrations, templates, frameworks, libraries and real world applications like Cardano Property Solutions.
+* **Q3 2026:** Pilot newly released Cardano tools e.g. Midnight-based credential verification systems, focusing on privacy-preserving education records.
+* **Q4 2026:** Achieve the milestone of certifying over **10,000 new developers** through university and community programs.
 
 The above reflects Coxygen Global's balance between immediate developer needs, protocol readiness and  Cardano's long-term adoption milestones.
 
