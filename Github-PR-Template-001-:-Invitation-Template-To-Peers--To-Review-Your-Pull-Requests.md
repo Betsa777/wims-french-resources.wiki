@@ -1,4 +1,4 @@
-👋 Hi @<username>,
+👋 Hi @ username,
 
 I’ve opened a new pull request for **<description>**.  
 Could you please review it when you have a chance?
