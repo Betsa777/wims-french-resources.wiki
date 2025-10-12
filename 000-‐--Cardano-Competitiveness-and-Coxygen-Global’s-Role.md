@@ -2,6 +2,14 @@
 
 > Cardano’s competitiveness and how Coxygen Global accelerates adoption through education, tooling, governance and  real-world deployments.
 
+Fund 14 Proposals Sep - Oct 2025:
+
+1. [Helios Coxylib](https://coxylib.xyz/)
+
+2. [rPAD-Pheidippedes e.g. Plutus Playground](https://coxygenrpad.xyz/)
+
+3. [Cardano RWAs Hackathon — 8 Industries, Open Templates](https://coxygen.co/rwa/)
+
 ## 📑 Table of Contents
 
 1. 🧭 Introduction
