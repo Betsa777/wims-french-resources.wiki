@@ -10,6 +10,7 @@
 * **Cardano Marketer and Promoter and blogger**
 * **Cardano Open Source Contributor**
 * **Cardano communities and events organizer and builder**
+* **Cardano Ambassador for South Africa**
 
 **Official links:**
 
