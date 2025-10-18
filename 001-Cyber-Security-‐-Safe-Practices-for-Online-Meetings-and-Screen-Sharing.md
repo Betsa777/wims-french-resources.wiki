@@ -1,3 +1,4 @@
+[English][French]
 
 <img width="319" height="415" alt="image" src="https://github.com/user-attachments/assets/257b3de4-cd0c-42de-a4f3-de4c52e07c72" />
 
@@ -207,4 +208,223 @@ For developers, sysadmins, or cybersecurity professionals:
 * For sensitive operations, isolate your meeting environment using **VMs or sandboxing**.
 * Assume every meeting could be recorded or monitored — act accordingly.
 * Combine **technical controls** (firewalls, VPNs, MFA) with **awareness habits** (checking links, locking screens).
+
+## 📚 **Table des matières**
+
+🧭 [Introduction](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#introduction)
+
+💻 [1. Comprendre les risques](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#understanding-the-risks)
+
+⚙️ [2. Préparer votre système avant la réunion](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#preparing-your-system)
+
+🧩 [3. Sécuriser les paramètres de Google Meet et Zoom](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#securing-meeting-settings)
+
+🔒 [4. Bonnes pratiques de partage d’écran sécurisé](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#safe-screen-sharing)
+
+🌐 [5. Sécurité du réseau et des comptes](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#network-security)
+
+🧹 [6. Après la réunion — Nettoyage et audit](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#after-meeting)
+
+🧠 [7. Techniques d’isolation avancées (pour les professionnels)](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#advanced-isolation)
+
+⚠️ [8. Erreurs courantes à éviter](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#common-mistakes)
+
+📖 [Glossaire des termes](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#glossary)
+
+
+## 🧭 Introduction
+
+Les outils de visioconférence tels que **Google Meet**, **Zoom** et **Microsoft Teams** sont devenus essentiels à la collaboration professionnelle et académique.
+Cependant, ces plateformes peuvent involontairement exposer des **données privées, fichiers ou identifiants** lorsque les utilisateurs partagent leur écran ou interagissent avec des participants inconnus.
+Ce tutoriel fournit une approche structurée et professionnelle pour protéger votre système, vos données et votre identité lors des réunions en ligne.
+
+
+## 💻 1. Comprendre les risques
+
+Lorsque vous rejoignez ou organisez une réunion virtuelle, votre système interagit avec des réseaux externes et des participants inconnus.
+Les menaces principales sont les suivantes :
+
+* 🕵️‍♂️ **Fuite de données visuelles :** Partage accidentel de fichiers sensibles, d’identifiants ou de messages personnels pendant le partage d’écran.
+* 💣 **Hameçonnage et ingénierie sociale :** Liens malveillants partagés dans le chat ou « faux support technique » demandant le contrôle de votre système.
+* 🐛 **Exploitation du contrôle à distance :** Certaines plateformes permettent à d’autres de demander le contrôle de l’écran ou des fichiers.
+* 🌐 **Espionnage réseau :** Des attaquants interceptent le trafic non chiffré sur des réseaux Wi-Fi non sécurisés.
+* ⚙️ **Logiciels non mis à jour :** Des versions obsolètes de Zoom ou Meet peuvent contenir des failles exploitées à distance.
+
+
+## ⚙️ 2. Préparer votre système avant la réunion
+
+Avant chaque réunion, suivez cette **check-list de préparation** :
+
+### 🔄 Mises à jour système et logicielles
+
+* Mettez à jour votre **système d’exploitation**, votre **navigateur** et votre **application Zoom/Meet** à la dernière version.
+* Installez les **correctifs de sécurité** en attente — les attaquants exploitent souvent des failles connues.
+
+### 👤 Utiliser un environnement dédié
+
+* Créez un **compte utilisateur séparé** ou une **machine virtuelle (VM)** exclusivement pour les réunions.
+
+  * Cela isole vos fichiers sensibles des partages d’écran publics.
+
+### 📂 Fermer les applications sensibles
+
+* Quittez toutes les applications contenant des données privées :
+
+  * Email, gestionnaires de mots de passe, messageries, outils de développement.
+* Fermez les onglets de navigateur non liés — surtout ceux de la banque ou des portails administratifs.
+
+### 🔔 Désactiver les notifications
+
+* Activez le mode **Ne pas déranger** :
+
+  * Windows → *Paramètres → Système → Assistance de concentration*
+  * macOS → *Centre de contrôle → Ne pas déranger*
+
+### 🖥️ Bureaux virtuels
+
+* Créez un **bureau propre et dédié** (`Win + Ctrl + D` sur Windows ou Mission Control sur macOS) uniquement pour la réunion.
+
+
+## 🧩 3. Sécuriser les paramètres de Google Meet et Zoom
+
+### 🧱 Google Meet
+
+* 🔐 **Désactiver l’accès rapide :** Oblige l’hôte à approuver chaque participant.
+* 🚫 **Limiter le partage d’écran :** Seul l’hôte ou certains participants autorisés peuvent présenter.
+* 🔇 **Contrôler micros et caméras :** Coupez le son des participants si nécessaire.
+* 📜 **Évitez les liens publics** — partagez-les via des invitations privées.
+
+### 🧰 Zoom
+
+* 🔑 **Utiliser des mots de passe** et **salles d’attente** pour toutes les réunions.
+* 🧍‍♂️ **Désactiver “Rejoindre avant l’hôte”** pour éviter les intrusions précoces.
+* 🚫 **Désactiver le transfert de fichiers et le contrôle à distance** (*Paramètres → En réunion*).
+* 🧍‍♀️ **Autoriser le partage d’écran : Hôte uniquement** sauf besoin explicite.
+* 🧩 **Verrouiller la réunion** après l’arrivée de tous les participants (*Sécurité → Verrouiller la réunion*).
+
+
+## 🔒 4. Bonnes pratiques de partage d’écran sécurisé
+
+Le partage d’écran est la fonctionnalité la plus risquée — suivez ces règles d’or :
+
+### 🪟 Partager des fenêtres spécifiques, pas tout l’écran
+
+* Sélectionnez toujours **une seule fenêtre ou un seul onglet** à partager.
+* Évitez de partager le bureau complet — il peut afficher des dossiers ou notifications personnels.
+
+### 📑 Préparer un « mode démo »
+
+* Utilisez des versions nettoyées de vos documents, diapositives ou codes (sans identifiants réels).
+* Utilisez des **données factices** pour les démonstrations en direct.
+
+### ⚠️ Ne jamais accorder le contrôle à distance
+
+* Refusez toute demande de contrôle à distance, sauf d’un administrateur de confiance.
+* Retirez immédiatement ce droit après assistance.
+
+### 🔗 Prudence avec le chat de réunion
+
+* Ne cliquez pas sur des liens ou pièces jointes inconnus.
+* Vérifiez toujours les URL en les saisissant manuellement.
+
+
+## 🌐 5. Sécurité du réseau et des comptes
+
+### 🛡️ Utiliser des connexions sécurisées
+
+* Préférez le **Wi-Fi privé ou filaire** avec chiffrement WPA2.
+* Évitez les réseaux publics ou les points d’accès mobiles.
+
+### 🔐 Activer l’authentification multifacteur (MFA)
+
+* Activez la MFA pour vos **comptes Google et Zoom** afin d’éviter le piratage.
+
+### 🌍 Protection par VPN
+
+* Utilisez le **VPN de votre entreprise** pour chiffrer le trafic et masquer votre adresse IP.
+
+### 🧱 Pare-feu et antivirus
+
+* Maintenez un **pare-feu actif** et mettez à jour votre antivirus régulièrement.
+* Surveillez l’apparition d’applications ou processus suspects après de grandes réunions publiques.
+
+
+## 🧹 6. Après la réunion — Nettoyage et audit
+
+### 🧼 Effacer les données temporaires
+
+* Copiez un espace vide dans le presse-papiers pour effacer les contenus sensibles.
+* Supprimez les enregistrements non essentiels ou stockez-les dans un **dossier chiffré**.
+
+### 🧾 Auditer les accès
+
+* Vérifiez la liste des participants — supprimez les comptes inconnus.
+* Inspectez les paramètres et configurations pour détecter des changements inattendus.
+
+### 🔒 Sécuriser le système
+
+* Déconnectez-vous de vos comptes de réunion.
+* Désactivez le VPN si inutile.
+* Redémarrez votre machine pour vider la mémoire et le cache.
+
+
+## 🧠 7. Techniques d’isolation avancées (pour les professionnels)
+
+Pour les développeurs, administrateurs système ou experts en cybersécurité :
+
+### 🧰 Machines virtuelles
+
+* Organisez les réunions dans une **VM (VirtualBox, VMware ou Qubes OS)**.
+* Conservez vos fichiers sensibles sur le système hôte.
+
+### 🧾 Navigateurs isolés
+
+* Utilisez **Firejail (Linux)** ou **Sandboxie (Windows)** pour isoler le navigateur.
+
+### 💾 Comptes temporaires
+
+* Créez des comptes **Google/Zoom éphémères** pour les démonstrations client.
+* Supprimez-les après utilisation.
+
+### 🔍 Surveillance du trafic réseau
+
+* Des outils comme **Wireshark** permettent de détecter des connexions suspectes pendant ou après la réunion.
+
+
+## ⚠️ 8. Erreurs courantes à éviter
+
+| ❌ Erreur                                 | 💡 Alternative sécurisée                    |
+| ---------------------------------------- | ------------------------------------------- |
+| Partager **tout l’écran**                | Partager une seule fenêtre ou un onglet     |
+| Utiliser un **Wi-Fi public**             | Utiliser un VPN ou un réseau privé          |
+| Laisser les **notifications activées**   | Activer le mode Ne pas déranger             |
+| Accepter des **demandes de contrôle**    | Ne jamais accorder de contrôle à un inconnu |
+| Cliquer sur des **liens dans le chat**   | Vérifier les liens manuellement             |
+| Utiliser un **compte personnel**         | Créer un compte professionnel dédié         |
+| Laisser les **liens de réunion publics** | Utiliser mots de passe et salles d’attente  |
+
+
+## 📖 Glossaire des termes
+
+| Terme                                   | Définition                                                                     |
+| --------------------------------------- | ------------------------------------------------------------------------------ |
+| **MFA (Authentification multifacteur)** | Méthode d’accès nécessitant plusieurs vérifications (mot de passe + code SMS). |
+| **VPN (Réseau privé virtuel)**          | Chiffre le trafic Internet et masque l’adresse IP.                             |
+| **Salle d’attente (Zoom)**              | Zone où l’hôte valide manuellement les participants.                           |
+| **Contrôle à distance (Zoom)**          | Permet à un autre utilisateur de contrôler votre écran — très risqué.          |
+| **Sandbox / VM**                        | Environnement isolé empêchant l’accès au reste du système.                     |
+| **Hameçonnage (Phishing)**              | Tentative de vol d’informations via emails ou liens piégés.                    |
+| **Accès rapide (Google Meet)**          | Option permettant l’entrée sans validation — à désactiver pour la sécurité.    |
+| **Pare-feu**                            | Outil logiciel ou matériel filtrant le trafic non autorisé.                    |
+| **Presse-papiers**                      | Mémoire temporaire contenant les données copiées.                              |
+| **Ne pas déranger**                     | Mode bloquant les notifications pendant les réunions.                          |
+
+
+### 🧩 Résumé
+
+* Toujours **partager le minimum**, **mettre à jour régulièrement** et **vérifier les participants**.
+* Pour les opérations sensibles, isolez l’environnement avec des **machines virtuelles ou sandbox**.
+* Considérez chaque réunion comme potentiellement enregistrée — adoptez une posture prudente.
+* Combinez **outils techniques** (pare-feu, VPN, MFA) et **bons réflexes humains** (vérification de liens, verrouillage d’écran).
+
 
