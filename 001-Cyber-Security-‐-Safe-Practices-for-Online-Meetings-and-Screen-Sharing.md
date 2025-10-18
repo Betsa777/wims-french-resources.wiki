@@ -1,15 +1,24 @@
 ## 📚 **Table of Contents**
 
-1. 🧭 [Introduction](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#introduction)
-2. 💻 [1. Understanding the Risks](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#understanding-the-risks)
-3. ⚙️ [2. Preparing Your System Before the Meeting](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#preparing-your-system)
-4. 🧩 [3. Securing Google Meet and Zoom Settings](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#securing-meeting-settings)
-5. 🔒 [4. Safe Screen Sharing Practices](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#safe-screen-sharing)
-6. 🌐 [5. Network and Account Security](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#network-security)
-7. 🧹 [6. After the Meeting — Clean Up and Audit](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#after-meeting)
-8. 🧠 [7. Advanced Isolation Techniques (For Professionals)](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#advanced-isolation)
-9. ⚠️ [8. Common Mistakes to Avoid](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#common-mistakes)
-10. 📖 [Glossary of Terms](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#glossary)
+🧭 [Introduction](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#introduction)
+
+💻 [1. Understanding the Risks](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#understanding-the-risks)
+
+⚙️ [2. Preparing Your System Before the Meeting](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#preparing-your-system)
+
+🧩 [3. Securing Google Meet and Zoom Settings](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#securing-meeting-settings)
+
+🔒 [4. Safe Screen Sharing Practices](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#safe-screen-sharing)
+
+🌐 [5. Network and Account Security](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#network-security)
+
+🧹 [6. After the Meeting — Clean Up and Audit](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#after-meeting)
+
+🧠 [7. Advanced Isolation Techniques (For Professionals)](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#advanced-isolation)
+
+⚠️ [8. Common Mistakes to Avoid](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#common-mistakes)
+
+📖 [Glossary of Terms](https://chatgpt.com/c/68f244df-b54c-832b-8778-a538147b0687#glossary)
 
 ## 🧭 Introduction 
 
