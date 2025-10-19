@@ -116,10 +116,12 @@ It encodes each `Char` as one byte (ASCII), ideal for deterministic blockchain d
 
 **Example:**
 
+-- example bech32Addr : addr_test1qqyk7gn3kxmdca42t2mkwmfkf5j54fyyh02ldaln267tu8tm3x27l4euuhcvdun55j6sedp5rv7wt0n0lvx88t20rn9qvaksx7
+
 ```haskell
 import qualified Data.ByteString.Char8 as C
 import qualified Data.ByteString.Base16 as B16
-let (Right raw) = B16.decode (C.pack "096f2271b1b6dc76aa5ab7676d364d25...")
+let (Right raw) = B16.decode (C.pack "096f2271b1b6dc76aa5ab7676d364d254aa484bbd5f6f7f356bcbe1d")
 ```
 
 **Why Base16?**
