@@ -1,5 +1,7 @@
 > **Goal:** Learn to load, inspect, and test your Plutus `Vesting.hs` module directly inside GHCi — exploring every type, conversion, and value that composes your `VestingDatum`.
 
+[Plutus Modules](https://haskell-plutus.gitbook.io/coxygen-global/)
+
 ## 🧭 Table of Contents
 
 1. [🎯 Goal & Prerequisites](#1-goal--prerequisites)
