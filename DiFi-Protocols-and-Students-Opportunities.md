@@ -1,5 +1,7 @@
 # 🧩 **2025 Blockchain DeFi Protocols vs Cardano DeFi Protocols**
 
+<img width="1209" height="765" alt="image" src="https://github.com/user-attachments/assets/d9fb3d7b-428c-44c5-a38a-81b3cc32107e" />
+
 ### *A Comparative Guide for Developers, Researchers, and Students*
 
 ## 📘 Table of Contents
