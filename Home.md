@@ -65,7 +65,7 @@ Once more, you are all welcome to the Haskell Plutus for Universities/Colleges.
    - **Rationale:** Must be proficient to join any open-source Cardano project.  
 9. Passionate learners without prerequisites are welcome and will gain top-tier Cardano developer skills.  
 10. Free courses for computer beginners (8 hrs):  
-    1. https://www.udemy.com/course/build-a-computer-101-free/  
+    1. https://www.udemy.com/course/functional-programming-for-javascript-developers/
     2. https://www.udemy.com/course/computer-architecture-an-introduction/  
     3. https://www.udemy.com/course/computer-literacy-essential-applications-for-everyday-use/  
     4. https://www.udemy.com/course/programming-101/  
