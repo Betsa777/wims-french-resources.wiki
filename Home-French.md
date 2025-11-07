@@ -1,6 +1,6 @@
 ## Intégration des étudiants en IT des universités : 16 universités ciblées dans le monde : 1300148 [Cardano Catalyst](https://projectcatalyst.io/)
 
-[Accueil-French](https://github.com/wimsio/universities/wiki/Home-French)
+[Accueil-French](https://github.com/Betsa777/wims-french-resources/wiki/Home-French)
 
 ![image](https://github.com/user-attachments/assets/89baab6f-2167-45ce-8179-765e77b896f5)
 
