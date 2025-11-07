@@ -9,7 +9,7 @@ L'image ci-dessus concerne le premier Plutus Pioneer Program sous la direction d
 [00. Aperçu du programme – Version anglaise](https://github.com/Betsa777/wims-french-resources/wiki/00.-Program-Overview-%E2%80%90-English-Version)
 [00. Aperçu du programme – Version française](https://github.com/Betsa777/wims-french-resources/wiki/00.-Aper%C3%A7u-du-programme-%E2%80%90-French-Version)
 
-## 1. Langue : Anglais
+## 1. Langue : Français
 
 ![image](https://github.com/user-attachments/assets/0c55384d-ef99-4b9a-8c04-31e64a87f7ae)
 
@@ -95,7 +95,7 @@ Encore une fois, bienvenue dans le programme Haskell Plutus pour universités et
     5. Pour plus de détails, voir [Aperçu du programme](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English-Version).
    [Descriptions détaillées des cours](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English-Version)
 
-### 🔰 Cours A : Certificat Débutant (CG-BHP-OC)
+### 🔰 Cours A : Qualification Débutant (CG-BHP-OC)
 
 1. **Théorie Haskell** – 40%
    1. [Cours Haskell A - HPM Education](https://haskell.hpmeducation.com/), [Vidéos HPM Education Eden Garden Pool](https://www.youtube.com/playlist?list=PLAoT_AQC5nO_2bMR85RJksJgcKlvIRKRQ)
