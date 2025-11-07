@@ -35,6 +35,7 @@ Once more, you are all welcome to the Haskell Plutus for Universities/Colleges.
 5. Provide live support and collaboration with the Intersect MBO Developer Advocate Program.[Developer Advicate Opportunities](https://devex.intersectmbo.org/)  
 6. Students contribute to Cardano Open Source Intersect GitHub activities (forks, pull requests, commits, developer experience, etc.). [IntersectMBO Job Opportunities](https://github.com/orgs/IntersectMBO/repositories) 
 7. Promote Cardano community products and services (funded by community voting), including Cardano Foundation, IOG, Intersect, stake pool operators, Emurgo, Gimbalabs, and global Cardano communities.
+8. Entrepreunership opportunities via various fund opportunities((Catalyst](https://projectcatalyst.io/funds))
 
 ### D. Live Support and Contact Details
 
