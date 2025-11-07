@@ -145,10 +145,10 @@ Once more, you are all welcome to the Haskell Plutus for Universities/Colleges.
    11. [What, Why & How Cardano](https://developers.cardano.org/docs/get-started/)
    12. [Cardano.org](https://cardano.org/)
 4. **Haskell Practicals** – 20%
-   1. [Haskell Practical Tasks Chapter 1–19](https://github.com/wimsio/universities/wiki/01.-HC1-%E2%80%90-Haskell-Chapter-1-Practical-Tasks:-Introduction)
+   1. [Haskell Practical Tasks Chapter 1–19](https://github.com/Betsa777/wims-french-resources/wiki/01.-HC1-%E2%80%90-Haskell-Chapter-1-Practical-Tasks:-Introduction)
    2. [Haskell Practical Tasks – HPM Education](https://haskell.hpmeducation.com/)
 5. **Plutus Practicals** – 30%
-   1. [Plutus Practicals – Marathons](https://github.com/wimsio/universities/wiki/Plutus-Practical-Examples(Marathons))
+   1. [Plutus Practicals – Marathons](https://github.com/Betsa777/wims-french-resources/wiki/Plutus-Practical-Examples(Marathons))
    2. [Plutus PPP4 – IOG](https://github.com/input-output-hk/plutus-pioneer-program/tree/fourth-iteration/code)
    3. [Kuber IDE](https://kuberide.com/kuber/login/?state=/ide)
 
@@ -176,10 +176,10 @@ Once more, you are all welcome to the Haskell Plutus for Universities/Colleges.
    11. [What, Why & How Cardano](https://developers.cardano.org/docs/get-started/)
    12. [Cardano.org](https://cardano.org/)
 4. **Haskell Practicals** – 10%
-   1. [Haskell Practical Tasks Chapter 1–19](https://github.com/wimsio/universities/wiki/01.-HC1-%E2%80%90-Haskell-Chapter-1-Practical-Tasks:-Introduction)
+   1. [Haskell Practical Tasks Chapter 1–19](https://github.com/Betsa777/wims-french-resources/wiki/01.-HC1-%E2%80%90-Haskell-Chapter-1-Practical-Tasks:-Introduction)
    2. [Haskell Practical Tasks – HPM Education](https://haskell.hpmeducation.com/)
 5. **Plutus Practicals** – 20%
-   1. [Plutus Practicals – Marathons](https://github.com/wimsio/universities/wiki/Plutus-Practical-Examples(Marathons))
+   1. [Plutus Practicals – Marathons](https://github.com/Betsa777/wims-french-resources/wiki/Plutus-Practical-Examples(Marathons))
    2. [Plutus PPP4 – IOG](https://github.com/input-output-hk/plutus-pioneer-program/tree/fourth-iteration/code)
    3. [Kuber IDE](https://kuberide.com/kuber/login/?state=/ide)
 6. **Production dApps** – 50%

@@ -6,10 +6,10 @@
 
 L’image ci-dessus représente le **premier programme Plutus Pioneer** sous la direction du Dr Lars. Tous les développeurs étaient très motivés. Mettons plus d’efforts pour devenir les futurs **ingénieurs clés Cardano** !
 
-[00. Program Overview – English Version](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English-Version)
-[00. Aperçu du programme – French Version](https://github.com/wimsio/universities/wiki/00.-Aper%C3%A7u-du-programme-%E2%80%90-French-Version)
+[00. Program Overview – English Version](https://github.com/Betsa777/wims-french-resources/wiki/00.-Program-Overview-%E2%80%90-English-Version)
+[00. Aperçu du programme – French Version](https://github.com/Betsa777/wims-french-resources/wiki/00.-Aper%C3%A7u-du-programme-%E2%80%90-French-Version)
 
-## 1. Langue : Anglais
+## 1. Langue : Français
 
 ![image](https://github.com/user-attachments/assets/0c55384d-ef99-4b9a-8c04-31e64a87f7ae)
 
@@ -92,8 +92,8 @@ Encore une fois, bienvenue à tous dans le programme **Haskell Plutus pour unive
 2. Le cours B nécessite la complétion de tous les modules A ; les modules A complétés sont crédités dans B et C.
 3. Le cours C nécessite la complétion de tous les modules A et B ; modules complétés crédités dans C.
 4. Les candidats peuvent commencer à n’importe quel niveau ; recommandé de commencer par A, puis B, puis C (commercialisation).
-5. Pour plus de détails, voir [Program Overview](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English-Version).
-[Descriptions détaillées des cours](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English-Version)
+5. Pour plus de détails, voir [Program Overview](https://github.com/Betsa777/wims-french-resources/wiki/00.-Program-Overview-%E2%80%90-English-Version).
+[Descriptions détaillées des cours](https://github.com/Betsa777/wims-french-resources/wiki/00.-Program-Overview-%E2%80%90-English-Version)
 
 ### 🔰 Cours A : Crédential Débutant (CG-BHP-OC)
 
