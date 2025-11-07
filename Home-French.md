@@ -62,7 +62,7 @@ Encore une fois, vous êtes tous les bienvenus à Haskell Plutus pour les univer
    - **Justification :** Les participants doivent déjà maîtriser ces outils pour rejoindre tout projet open source Cardano.  
 9. Les passionnés sans prérequis sont les bienvenus et acquerront des compétences de haut niveau en développement Cardano.  
 10. Cours Udemy gratuits pour les bases informatiques (8 h) :  
-    1. https://www.udemy.com/course/build-a-computer-101-free/  
+    1. https://www.udemy.com/course/functional-programming-for-javascript-developers/ 
     2. https://www.udemy.com/course/computer-architecture-an-introduction/  
     3. https://www.udemy.com/course/computer-literacy-essential-applications-for-everyday-use/  
     4. https://www.udemy.com/course/programming-101/  
