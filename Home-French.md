@@ -1,12 +1,13 @@
 ## Intégration des étudiants en IT de l'enseignement supérieur ciblant 16 universités dans le monde : 1300148 [Cardano Catalyst](https://projectcatalyst.io/)
 
-[Accueil-French](https://github.com/Betsa777/wims-french-resources/wiki/Home-French)
+[Accueil-Français](https://github.com/Betsa777/wims-french-resources/wiki/Home-French)
 
 ![image](https://github.com/user-attachments/assets/89baab6f-2167-45ce-8179-765e77b896f5)
 
-L'image ci-dessus concerne le premier Plutus Pioneer Program sous la direction du Dr Lars. Tous les développeurs présents étaient très travailleurs. Efforçons-nous davantage et devenons les futurs Cardano Key Engineers !
+L'image ci-dessus concerne le premier Plutus Pioneer Program sous la direction du Dr Lars. Tous les développeurs présents étaient très travailleurs. Efforçons-nous davantage et devenons les futurs Ingénieurs Clés de Cardano !
 
 [00. Aperçu du programme – Version anglaise](https://github.com/Betsa777/wims-french-resources/wiki/00.-Program-Overview-%E2%80%90-English-Version)
+
 [00. Aperçu du programme – Version française](https://github.com/Betsa777/wims-french-resources/wiki/00.-Aper%C3%A7u-du-programme-%E2%80%90-French-Version)
 
 ## 1. Langue : Français
@@ -24,7 +25,7 @@ Encore une fois, bienvenue dans le programme Haskell Plutus pour universités et
 
 ### B. Objectif principal
 
-1. Développer l’écosystème des développeurs Cardano et former les étudiants universitaires/du collège au développement de Smart Contracts Cardano Web 3.
+1. Développer l’écosystème des développeurs Cardano et former les étudiants universitaires et du collège au développement de Smart Contracts Cardano Web 3.
 
 ### C. Objectifs spécifiques
 
@@ -95,7 +96,7 @@ Encore une fois, bienvenue dans le programme Haskell Plutus pour universités et
     5. Pour plus de détails, voir [Aperçu du programme](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English-Version).
    [Descriptions détaillées des cours](https://github.com/wimsio/universities/wiki/00.-Program-Overview-%E2%80%90-English-Version)
 
-### 🔰 Cours A : Qualification Débutant (CG-BHP-OC)
+### 🔰 Cours A : Niveau Débutant (CG-BHP-OC)
 
 1. **Théorie Haskell** – 40%
    1. [Cours Haskell A - HPM Education](https://haskell.hpmeducation.com/), [Vidéos HPM Education Eden Garden Pool](https://www.youtube.com/playlist?list=PLAoT_AQC5nO_2bMR85RJksJgcKlvIRKRQ)
@@ -120,7 +121,7 @@ Encore une fois, bienvenue dans le programme Haskell Plutus pour universités et
    12. [Cardano.org](https://cardano.org/)
 
 
-### ⚙️ Cours B : Certificat Intermédiaire (CG-IHP-OC)
+### ⚙️ Cours B : Niveau Intermédiaire (CG-IHP-OC)
 
 1. **Théorie Haskell** – 40%
    1. [Cours Haskell A - HPM Education](https://haskell.hpmeducation.com/)
@@ -151,7 +152,7 @@ Encore une fois, bienvenue dans le programme Haskell Plutus pour universités et
    2. [Plutus PPP4 – IOG](https://github.com/input-output-hk/plutus-pioneer-program/tree/fourth-iteration/code)
    3. [IDE Kuber](https://kuberide.com/kuber/login/?state=/ide)
 
-### 🚀 Cours C : Certificat Avancé (CG-AHP-OC)
+### 🚀 Cours C : Niveau Avancé (CG-AHP-OC)
 
 1. **Théorie Haskell** – 5%
    1. [Cours Haskell A - HPM Education](https://haskell.hpmeducation.com/)
@@ -190,7 +191,7 @@ Encore une fois, bienvenue dans le programme Haskell Plutus pour universités et
    3. Durabilité, évolutivité, sécurité, support – 30%
    4. Innovation, robustesse, décentralisation, etc. – 20%
 
-## G: Certifications et formations Cardano optionnelles
+## G:  Formations Cardano Optionnel
 
 - [Cardano Blockchain Certified Associate (CBCA)](https://www.pearsonvue.com/us/en/cardanofoundation.html)
 - [IOG Academy](https://iohk.io/en/blog/posts/2023/02/09/iog-academy-the-pathway-to-becoming-a-cardano-smart-contract-developer/)
