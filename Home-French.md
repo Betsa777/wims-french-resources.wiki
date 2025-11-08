@@ -7,7 +7,6 @@
 L'image ci-dessus concerne le premier Plutus Pioneer Program sous la direction du Dr Lars. Tous les développeurs présents étaient très travailleurs. Efforçons-nous davantage et devenons les futurs Ingénieurs Clés de Cardano !
 
 [00. Aperçu du programme – Version anglaise](https://github.com/Betsa777/wims-french-resources/wiki/00.-Program-Overview-%E2%80%90-English-Version)
-
 [00. Aperçu du programme – Version française](https://github.com/Betsa777/wims-french-resources/wiki/00.-Aper%C3%A7u-du-programme-%E2%80%90-French-Version)
 
 ## 1. Langue : Français
